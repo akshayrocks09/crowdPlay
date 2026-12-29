@@ -14,7 +14,7 @@ withDefaults(defineProps<{ size?: number; word?: boolean }>(), { size: 42, word:
         <path d="M7 16c1.6 1.6 8.4 1.6 10 0" stroke="#fff" stroke-width="2.2" stroke-linecap="round" />
       </svg>
     </span>
-    <span v-if="word" class="word">doot</span>
+    <span v-if="word" class="word">crowdPlay</span>
     <span class="sr-only">CrowdPlay</span>
   </span>
 </template>

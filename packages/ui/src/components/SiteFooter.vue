@@ -33,15 +33,9 @@ import DootLogo from './DootLogo.vue'
           <a href="/privacy">Privacy</a>
           <a href="/terms">Terms</a>
         </div>
-        <div class="fcol">
-          <h5>Support</h5>
-          <a href="https://ko-fi.com/hackbuild" target="_blank" rel="noopener">Ko-fi</a>
-          <a href="https://patreon.com/HackBuild" target="_blank" rel="noopener">Patreon</a>
-        </div>
       </div>
       <p class="fnote mono">
         crowdplay.app, a home for collaborative party games. Host on a screen, play on a phone.
-        Made by <a href="https://hack.build" target="_blank" rel="noopener" class="fmade">hack.build</a>.
       </p>
     </div>
   </footer>

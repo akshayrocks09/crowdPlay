@@ -20,19 +20,6 @@ import { DootLogo } from '@crowdplay/ui'
           servers running, keeps the games free, lets us actually eat, and frees us up to
           build more things for you to play with.
         </p>
-        <div class="cta">
-          <a class="btn btn-primary btn-lg" href="https://ko-fi.com/hackbuild" target="_blank" rel="noopener">
-            &#9749; Buy us a Ko-fi
-          </a>
-          <a class="btn btn-ghost btn-lg" href="https://patreon.com/HackBuild" target="_blank" rel="noopener">
-            Support on Patreon
-          </a>
-        </div>
-        <p class="madeby">
-          Built by <b>Akshay</b> and <b>Danielle Marie Pereira</b> at
-          <a href="https://hack.build" target="_blank" rel="noopener" class="hl-link">hack.build</a>.
-          Thank you for being here.
-        </p>
         <NuxtLink to="/explore" class="back">&larr; Back to the games</NuxtLink>
       </div>
     </div>

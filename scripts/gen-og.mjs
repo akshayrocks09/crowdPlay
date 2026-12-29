@@ -71,7 +71,7 @@ const html = `<!doctype html>
     <div class="left">
       <div class="brand">
         <span class="logo"><span>d</span></span>
-        <span class="wordmark">doot</span>
+        <span class="wordmark">crowdPlay</span>
       </div>
       <h1>Put a game on the <span class="hl">big screen.</span></h1>
       <p>Everyone joins from their phone. Trivia, drawing, polls, and party games, live in any room.</p>

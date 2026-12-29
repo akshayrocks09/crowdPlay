@@ -41,7 +41,7 @@ const roundCount = computed(() => game.value?.config.rounds.length ?? 0)
 // Link preview: the game's own cover as the image, the title as the headline, and
 // "Doot" as the site so a shared link reads as a game from doot.games.
 useDootSeo({
-  title: `${game.value.title} on Doot`,
+  title: `${game.value.title} on CrowdPlay`,
   shareTitle: game.value.title,
   description:
     game.value.description ||

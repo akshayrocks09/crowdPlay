@@ -460,7 +460,7 @@ const order = computed<Array<'teams' | 'leaderboard' | 'awards' | 'breakdowns'>>
              carousel for free and hide the very thing this page exists to catch. -->
         <div class="host-box">
           <div class="sim-wrap">
-            <div class="sim-bar">doot &nbsp; 12 players &nbsp; connected &nbsp; ABCD</div>
+            <div class="sim-bar">crowdPlay &nbsp; 12 players &nbsp; connected &nbsp; ABCD</div>
             <div class="sim-body">
               <div class="sim-results">
                 <GameResults :results="scenario.results" :teams="scenario.teams ?? []" :me="me" :order="order" />

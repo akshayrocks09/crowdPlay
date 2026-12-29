@@ -31,7 +31,7 @@ const kindLabel = { generic: 'Generic', quiz: 'Quiz', prompt: 'Prompt', card: 'C
 const sample = computed(() => deck.value?.rows.slice(0, 12) ?? [])
 
 useDootSeo({
-  title: `${deck.value.name} on Doot`,
+  title: `${deck.value.name} on CrowdPlay`,
   shareTitle: deck.value.name,
   description: deck.value.description || `A reusable content deck for Doot party games (${deck.value.rows.length} rows).`,
   type: 'article',

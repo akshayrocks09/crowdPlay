@@ -21,7 +21,7 @@ if (!game.value) {
 const canRemix = computed(() => !!getPlugin(id.value)?.contentPool)
 
 useDootSeo({
-  title: `${game.value?.name} on Doot`,
+  title: `${game.value?.name} on CrowdPlay`,
   shareTitle: game.value?.name,
   description:
     game.value?.description ||
@@ -38,7 +38,7 @@ useDootSeo({
         <div class="detail-cover">
           <GameCover :title="game.name" :type="game.id" ratio="16 / 9" />
         </div>
-        <span class="kicker">{{ game.flagship ? 'Game From Doot' : 'Building block' }}</span>
+        <span class="kicker">{{ game.flagship ? 'Game From CrowdPlay' : 'Building block' }}</span>
         <h1 class="detail-title">{{ game.name }}</h1>
         <p v-if="game.description" class="detail-desc">{{ game.description }}</p>
         <p class="detail-note">
