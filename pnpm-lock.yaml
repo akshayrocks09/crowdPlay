@@ -41,19 +41,19 @@ importers:
 
   apps/web:
     dependencies:
-      '@doot-games/engine':
+      '@crowdplay/engine':
         specifier: workspace:*
         version: link:../../packages/engine
-      '@doot-games/games':
+      '@crowdplay/games':
         specifier: workspace:*
         version: link:../../packages/games
-      '@doot-games/sdk':
+      '@crowdplay/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@doot-games/themes':
+      '@crowdplay/themes':
         specifier: workspace:*
         version: link:../../packages/themes
-      '@doot-games/ui':
+      '@crowdplay/ui':
         specifier: workspace:*
         version: link:../../packages/ui
       '@libsql/client':
@@ -96,16 +96,16 @@ importers:
 
   packages/games:
     dependencies:
-      '@doot-games/engine':
+      '@crowdplay/engine':
         specifier: workspace:*
         version: link:../engine
-      '@doot-games/sdk':
+      '@crowdplay/sdk':
         specifier: workspace:*
         version: link:../sdk
-      '@doot-games/themes':
+      '@crowdplay/themes':
         specifier: workspace:*
         version: link:../themes
-      '@doot-games/ui':
+      '@crowdplay/ui':
         specifier: workspace:*
         version: link:../ui
       obscenity:
@@ -130,10 +130,10 @@ importers:
 
   packages/sdk:
     dependencies:
-      '@doot-games/engine':
+      '@crowdplay/engine':
         specifier: workspace:*
         version: link:../engine
-      '@doot-games/themes':
+      '@crowdplay/themes':
         specifier: workspace:*
         version: link:../themes
       vue:
@@ -147,10 +147,10 @@ importers:
 
   packages/ui:
     dependencies:
-      '@doot-games/engine':
+      '@crowdplay/engine':
         specifier: workspace:*
         version: link:../engine
-      '@doot-games/themes':
+      '@crowdplay/themes':
         specifier: workspace:*
         version: link:../themes
       pixi.js:

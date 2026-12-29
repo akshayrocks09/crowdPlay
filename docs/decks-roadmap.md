@@ -274,7 +274,7 @@ and `HostRoom.resolveConfig` re-runs `buildConfig` over `poolRowsFor(contentPool
   `redactDecks(rounds, decks, pluginId)` null a typed pool deck's answer columns for
   non-owners, since the pool deck is not a bound deck. Typed remixes go save_deck → deckId.
 - **Decks by CrowdPlay (DONE, growing):** `scripts/seed-decks.mjs` upserts public + remixable
-  starter decks (`scripts/decks-by-doot.data.mjs`) for every pool game, idempotent by name
+  starter decks (`scripts/decks-by-crowdplay.data.mjs`) for every pool game, idempotent by name
   under a stable CrowdPlay account. Add more themed decks by editing the data file and re-running.
 - **Phase 3 (DONE for both custom-flow flagships):** a custom-flow game's dominant pool is
   deck-fed through the SAME single-pool `contentPool`. The insight: **no new `fromRows` SDK

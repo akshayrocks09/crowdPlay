@@ -13,8 +13,8 @@
  * anchors the thumb clusters to the bottom and floats the watch-stream across the
  * empty top. A size control scales every control via `--control-scale`.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GamePlugin } from '@doot-games/sdk'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GamePlugin } from '@crowdplay/sdk'
 import {
   type AnalogInputEvent,
   Avatar,
@@ -27,7 +27,7 @@ import {
   Segmented,
   ToggleSwitch,
   createGamepadBridge,
-} from '@doot-games/ui'
+} from '@crowdplay/ui'
 import { computed, nextTick, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import { layoutFor } from './layouts'
 import { consoleSpec } from './logic'

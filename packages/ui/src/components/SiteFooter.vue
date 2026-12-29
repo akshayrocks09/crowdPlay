@@ -23,12 +23,12 @@ import DootLogo from './DootLogo.vue'
           <h5>Create</h5>
           <a href="/create">Make a game</a>
           <a href="/create">Game types</a>
-          <a href="https://github.com/akshayrocks09/doot-games/blob/main/docs/external-plugins.md" target="_blank" rel="noopener">Link your plugin</a>
+          <a href="https://github.com/akshayrocks09/crowdplay/blob/main/docs/external-plugins.md" target="_blank" rel="noopener">Link your plugin</a>
         </div>
         <div class="fcol">
           <h5>About</h5>
-          <a href="https://github.com/akshayrocks09/doot-games" target="_blank" rel="noopener">Open source</a>
-          <a href="https://github.com/akshayrocks09/doot-games#deploy" target="_blank" rel="noopener">Self-host</a>
+          <a href="https://github.com/akshayrocks09/crowdplay" target="_blank" rel="noopener">Open source</a>
+          <a href="https://github.com/akshayrocks09/crowdplay#deploy" target="_blank" rel="noopener">Self-host</a>
           <a href="https://clasp.to" target="_blank" rel="noopener">Built on CLASP</a>
           <a href="/privacy">Privacy</a>
           <a href="/terms">Terms</a>

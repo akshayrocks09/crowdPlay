@@ -1,4 +1,4 @@
-# @doot-games/games
+# @crowdplay/games
 
 First-party blocks, games, the generic renderer, and the registry.
 
@@ -25,7 +25,7 @@ First-party blocks, games, the generic renderer, and the registry.
   `quizOrDie`, `typeTheAnswer`, `wouldYouRather`, `tierList`, `overUnder`, `categories`,
   `survey`, `spectrum`, `wager`, `storyChain`, `doodleChain`, `wavelength`, `bingo`
   (per-player cards, host-called), `callIt` (host-resolved live predictions). The
-  authoritative list is `gameCatalog` (`@doot-games/games/catalog`).
+  authoritative list is `gameCatalog` (`@crowdplay/games/catalog`).
 - Registry: `builtinPlugins`, `getPlugin`, `listPlugins`.
 - Renderer: `GameHost`, `GamePlayer`, `GameResults` (generic) + `derive.ts`
   (`gameRounds`, `redactGameConfig`, `gameAnswerKeys`, `scoreGame`, `getBlock`,
@@ -33,7 +33,7 @@ First-party blocks, games, the generic renderer, and the registry.
   `buildRevealSummary`, `seededShuffle`).
 - `parseMarkdownGame` - build a `GameComposition` from a markdown spec
   (see `docs/markdown-games.md`).
-- `@doot-games/games/catalog` - a **server-safe** subpath (plain data, no `.vue`)
+- `@crowdplay/games/catalog` - a **server-safe** subpath (plain data, no `.vue`)
   with the game catalog, `isKnownPlugin`, and `REDACTION_RULES` for API-side
   answer withholding.
 

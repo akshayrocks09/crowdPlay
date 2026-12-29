@@ -1,5 +1,5 @@
 /** Guess, a single-type game composing only the guess block. */
-import { type RoundInstance, defineGame } from '@doot-games/sdk'
+import { type RoundInstance, defineGame } from '@crowdplay/sdk'
 import { guessBlock } from '../../blocks/guess/block'
 
 const rounds: RoundInstance[] = ['Round One', 'Round Two', 'Round Three'].map((subject) => ({

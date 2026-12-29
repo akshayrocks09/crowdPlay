@@ -1,5 +1,5 @@
-import type { BlockResultsContext, DeriveContext, RevealContext, ScorePlayer } from '@doot-games/sdk'
-import type { DrawValue } from '@doot-games/ui'
+import type { BlockResultsContext, DeriveContext, RevealContext, ScorePlayer } from '@crowdplay/sdk'
+import type { DrawValue } from '@crowdplay/ui'
 import { describe, expect, it } from 'vitest'
 import {
   type DrawVoteAnswer,

@@ -5,8 +5,8 @@
  * reveal the true answer is marked TRUTH, lies are credited to their author,
  * and the vote counts show who got fooled.
  */
-import type { RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
+import type { RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
 import { computed } from 'vue'
 import type { FibContent, FibInput, FibRevealSummary } from './block'
 

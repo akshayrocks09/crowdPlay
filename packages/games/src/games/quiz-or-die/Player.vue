@@ -9,8 +9,8 @@
  * per-player channels the host listens to; a no-answer simply never arrives and the
  * host's deadline handles it.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GamePlugin } from '@doot-games/sdk'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GamePlugin } from '@crowdplay/sdk'
 import { computed, onMounted, ref, watch } from 'vue'
 import GameResults from '../../runtime/GameResults.vue'
 import { doll, ghostDoll } from './cast'

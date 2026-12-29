@@ -12,7 +12,7 @@
  * players), PHONES (default 5 browser players), SHOTS=1 to save screenshots.
  */
 import { chromium } from 'playwright'
-import { createClaspRelay, createRoom, makeRoomCode } from '@doot-games/engine'
+import { createClaspRelay, createRoom, makeRoomCode } from '@crowdplay/engine'
 
 // @clasp-to/core logs every publish ACK to stdout; mute that noise, keep our logs.
 const _log = console.log.bind(console)

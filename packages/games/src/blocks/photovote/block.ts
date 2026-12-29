@@ -16,7 +16,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import { aggregateMultiplier, pityPoints, sweepBonus, topVoted, voteSharePoints } from '../scoring'
 import { scaleReadTimer } from '../timing'
 import PhotoVoteHost from './PhotoVoteHost.vue'

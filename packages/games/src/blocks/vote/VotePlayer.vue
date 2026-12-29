@@ -7,8 +7,8 @@
  * mount paths that don't pass it. Computed locally, so the gallery stays
  * anonymous (the public config never carries author info).
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { OptionGrid } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { OptionGrid } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { VoteContent, VoteInput } from './block'
 

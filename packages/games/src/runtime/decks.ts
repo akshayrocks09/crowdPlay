@@ -13,7 +13,7 @@
  * derived judge (two-phase pools) shift `from` indices on expansion and are a phase-2
  * concern; `from` is preserved literally here. See docs/content-decks-plan.md.
  */
-import type { ContentPool, Deck, DeckUse, GamePlugin, GameComposition, RoundInstance } from '@doot-games/sdk'
+import type { ContentPool, Deck, DeckUse, GamePlugin, GameComposition, RoundInstance } from '@crowdplay/sdk'
 import { REDACTION_RULES } from '../catalog'
 import { getBlock, seededShuffle } from './derive'
 

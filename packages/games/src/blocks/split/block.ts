@@ -14,7 +14,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import { crowdBloc } from '../../runtime/crowd'
 import { safetyEntries } from '../safety'
 import { aggregateMultiplier, closenessToHalf, revealMultiplier, splitPoints } from '../scoring'

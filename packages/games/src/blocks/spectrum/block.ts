@@ -8,7 +8,7 @@
  * NOTE: this is the crowd-consensus variant, NOT the clue-giver "Wavelength" (which
  * needs per-player views inside a derived round, an engine gap; see the plan).
  */
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import {
   type BlockResultsContext,
   type ResultsFragment,
@@ -16,7 +16,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import SpectrumHost from './SpectrumHost.vue'
 import SpectrumPlayer from './SpectrumPlayer.vue'
 import SpectrumReveal from './SpectrumReveal.vue'

@@ -2,7 +2,7 @@
    Doot design-system base. Reset, typography, page background, and the
    accessibility baseline. Theme tokens are applied separately (the app injects
    the output of `allThemesCss()` and toggles `data-theme`). Component classes
-   live in `@doot-games/ui`. Fonts (Baloo 2, Figtree, DM Mono) are loaded by the
+   live in `@crowdplay/ui`. Fonts (Baloo 2, Figtree, DM Mono) are loaded by the
    host app. Canonical look: doot-mockup.html.
    ============================================================================= */
 

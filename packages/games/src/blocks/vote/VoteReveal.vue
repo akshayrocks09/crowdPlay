@@ -4,7 +4,7 @@
  * the big one (closing the "answers are up, look at the big screen" gap). Shows
  * the winner(s) and what the player voted for.
  */
-import { Icon } from '@doot-games/ui'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import { winnersOf } from '../scoring'
 import type { VoteContent, VoteInput, VoteRevealSummary } from './block'

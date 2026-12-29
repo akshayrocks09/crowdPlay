@@ -5,8 +5,8 @@
  * seeded by the room code). Facts are deliberately the kind nobody knows exactly,
  * so guessing in the ballpark is the whole point.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { ballparkBlock } from '../../blocks/ballpark/block'
 import { ballparkFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

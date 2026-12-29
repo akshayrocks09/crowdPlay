@@ -6,9 +6,9 @@
  * never submit) and never reads other players' answers (the engine doesn't even
  * subscribe an audience to inputs). A companion to the big screen, not a controller.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GameComposition, GamePlugin, StandardResults } from '@doot-games/sdk'
-import { StandingsPeek } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GameComposition, GamePlugin, StandardResults } from '@crowdplay/sdk'
+import { StandingsPeek } from '@crowdplay/ui'
 import { computed, ref, watch } from 'vue'
 import GameResults from './GameResults.vue'
 import { getBlock } from './derive'

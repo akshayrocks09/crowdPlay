@@ -9,7 +9,7 @@ import { computed } from 'vue'
 import { teamColor } from '../visuals'
 import Leaderboard from './Leaderboard.vue'
 
-// Local result shapes (ui must not import @doot-games/sdk; it mirrors the SDK's
+// Local result shapes (ui must not import @crowdplay/sdk; it mirrors the SDK's
 // StandardResults structurally, exactly as Leaderboard mirrors LeaderboardEntry).
 interface LbEntry {
   id?: string

@@ -9,7 +9,7 @@
  * With no live room (the editor preview) it falls back to item 0, so the preview shows
  * the real one-item-at-a-time experience.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
+import { injectDootRoom } from '@crowdplay/engine/vue'
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 import type { TierContent, TierInput } from './block'
 import { DEFAULT_TIERS, textOn } from './logic'

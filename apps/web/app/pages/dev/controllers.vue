@@ -24,7 +24,7 @@ import {
   Thumbstick,
   ToggleSwitch,
   createGamepadBridge,
-} from '@doot-games/ui'
+} from '@crowdplay/ui'
 import { computed, onUnmounted, ref } from 'vue'
 
 useHead({ title: 'Controller kit, dev showcase' })

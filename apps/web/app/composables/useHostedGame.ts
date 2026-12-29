@@ -1,5 +1,5 @@
-import type { LoadedGame, RelayValue, RoomMeta } from '@doot-games/engine'
-import type { DootRoom } from '@doot-games/engine/vue'
+import type { LoadedGame, RelayValue, RoomMeta } from '@crowdplay/engine'
+import type { DootRoom } from '@crowdplay/engine/vue'
 import {
   type FilterTier,
   buildAssignContent,
@@ -12,8 +12,8 @@ import {
   maskDerivedPublish,
   redactGameConfig,
   resolveComposition,
-} from '@doot-games/games'
-import type { GameComposition, GamePlugin, ScorePlayer } from '@doot-games/sdk'
+} from '@crowdplay/games'
+import type { GameComposition, GamePlugin, ScorePlayer } from '@crowdplay/sdk'
 import { provide, ref, watch } from 'vue'
 import type { HostLobby } from './useHostSession'
 

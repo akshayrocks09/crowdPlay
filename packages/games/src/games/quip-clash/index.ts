@@ -7,8 +7,8 @@
  *
  * It is pure composition, [quip, vote, quip, vote, ...], with no custom views.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { quipBlock } from '../../blocks/quip/block'
 import { voteBlock } from '../../blocks/vote/block'
 import { promptFromRow } from '../../runtime/decks'

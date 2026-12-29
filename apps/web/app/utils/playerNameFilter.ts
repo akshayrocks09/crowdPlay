@@ -1,4 +1,4 @@
-import { maskText } from '@doot-games/games'
+import { maskText } from '@crowdplay/games'
 
 /**
  * The display-name policy for player names shown on the shared big screen + rosters.

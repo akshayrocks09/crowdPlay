@@ -7,7 +7,7 @@
  * is over, so we keep only what a moderator needs to find the offending game (its
  * title + type) and the room it happened in.
  */
-import { z } from '@doot-games/sdk'
+import { z } from '@crowdplay/sdk'
 import { desc, eq, sql } from 'drizzle-orm'
 import { REPORT_REASONS, type ReportReason, type ReportStatus, reports, useDb } from './db'
 

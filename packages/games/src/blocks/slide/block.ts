@@ -4,7 +4,7 @@
  * Useful as a rules screen, an intro, an interstitial, or a credits slide between
  * rounds. The host advances it with a single button; it scores nothing.
  */
-import { defineBlock, z } from '@doot-games/sdk'
+import { defineBlock, z } from '@crowdplay/sdk'
 import SlideView from './SlideView.vue'
 
 export const slideContentSchema = z.object({

@@ -4,7 +4,7 @@
  * The player's own lie comes from their make-round submission (the relay only
  * gives a player their own input); the vote counts come from the reveal summary.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
+import { injectDootRoom } from '@crowdplay/engine/vue'
 import { computed } from 'vue'
 import type { FibContent, FibInput, FibRevealSummary } from './block'
 

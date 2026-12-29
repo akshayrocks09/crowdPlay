@@ -19,8 +19,8 @@
  * votable text via the make block's `toVoteText` (Quip = its text; a Mad Lib =
  * its filled-in story), so the pattern composes across make blocks.
  */
-import { quipBlock, seededShuffle, voteBlock } from '@doot-games/games'
-import { type GameComposition, defineGame } from '@doot-games/sdk'
+import { quipBlock, seededShuffle, voteBlock } from '@crowdplay/games'
+import { type GameComposition, defineGame } from '@crowdplay/sdk'
 
 const PROMPT_POOL: string[] = [
   'The worst possible name for a boat: ___',

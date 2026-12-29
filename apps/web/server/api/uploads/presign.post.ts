@@ -1,4 +1,4 @@
-import { z } from '@doot-games/sdk'
+import { z } from '@crowdplay/sdk'
 
 const presignSchema = z.object({
   contentType: z.enum(['image/png', 'image/jpeg', 'image/gif', 'image/webp']),

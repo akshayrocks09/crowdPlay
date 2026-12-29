@@ -4,9 +4,9 @@
  * then the author reveal + a crowned winner at reveal. Author names come from the
  * public reveal summary the host published, so the big screen and phones agree.
  */
-import type { RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { Icon, RobotRapper, cancelSpeech, speakLines } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { Icon, RobotRapper, cancelSpeech, speakLines } from '@crowdplay/ui'
 import { computed, onUnmounted, ref } from 'vue'
 import { winnersOf } from '../scoring'
 import type { VoteContent, VoteInput, VoteRevealSummary } from './block'

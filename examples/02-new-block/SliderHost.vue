@@ -7,7 +7,7 @@
  * (Opinion blocks have no `answer`. A block with a right answer would read the
  * `answer` prop, which the engine only provides at the reveal step.)
  */
-import type { RoundState } from '@doot-games/engine'
+import type { RoundState } from '@crowdplay/engine'
 import { computed } from 'vue'
 import type { SliderContent, SliderInput } from './block'
 

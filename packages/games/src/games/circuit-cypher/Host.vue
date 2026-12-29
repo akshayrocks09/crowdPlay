@@ -19,10 +19,10 @@
  * Everything that decides a winner is the pure, tested logic in
  * `cypher-bracket.ts`/`scoring.ts`; this component is the driver + the show.
  */
-import type { RelayValue } from '@doot-games/engine'
-import { isEligible } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GameComposition, GamePlugin, StandardResults } from '@doot-games/sdk'
+import type { RelayValue } from '@crowdplay/engine'
+import { isEligible } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GameComposition, GamePlugin, StandardResults } from '@crowdplay/sdk'
 import {
   type ArenaAudio,
   ConfettiBurst,
@@ -42,7 +42,7 @@ import {
   speakVox,
   speechLooksSilent,
   warmUpSpeech,
-} from '@doot-games/ui'
+} from '@crowdplay/ui'
 import { type Ref, computed, inject, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import { type BarsContent, type BarsInput, barsBlock, renderVerse } from '../../blocks/bars/block'
 import GameResults from '../../runtime/GameResults.vue'

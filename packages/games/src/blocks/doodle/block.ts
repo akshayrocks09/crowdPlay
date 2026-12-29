@@ -23,8 +23,8 @@ import {
   type ScorePlayer,
   defineBlock,
   z,
-} from '@doot-games/sdk'
-import type { DrawStroke, DrawValue } from '@doot-games/ui'
+} from '@crowdplay/sdk'
+import type { DrawStroke, DrawValue } from '@crowdplay/ui'
 import { chainOrder, chainPrevSource, chainRingFromSources, chainSourceFor, chainThreads } from '../../runtime/chain'
 import DoodleHost from './DoodleHost.vue'
 import DoodlePlayer from './DoodlePlayer.vue'

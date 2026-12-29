@@ -2,10 +2,10 @@
  * Pit Party audio. The per-kart engine drone, ambient bed, and one-shot SFX are
  * synthesized in Web Audio (so they travel with a tab cast, unlike speechSynthesis),
  * ported from the KERF prototype. Sample-based music + extra SFX (the licensed car /
- * racing / arcade assets) load through the reusable `@doot-games/ui` Sampler and
+ * racing / arcade assets) load through the reusable `@crowdplay/ui` Sampler and
  * play through the same master gain. SSR-safe: every method no-ops with no context.
  */
-import { createSampler, type Sampler } from '@doot-games/ui'
+import { createSampler, type Sampler } from '@crowdplay/ui'
 import type { Kart, RaceEvent } from '../sim/types'
 
 interface EngineNodes {

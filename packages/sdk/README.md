@@ -1,4 +1,4 @@
-# @doot-games/sdk
+# @crowdplay/sdk
 
 The authoring contract. Games are **blocks** + **compositions**.
 
@@ -17,5 +17,5 @@ The authoring contract. Games are **blocks** + **compositions**.
 - `gameManifestSchema` / `GameManifest` (incl. `flagship?`), results types
   (`StandardResults`, `LeaderboardEntry`, `Distribution`, `StatItem`), and `z`.
 
-The sdk imports `@doot-games/engine` and `@doot-games/themes` (types only). It never
+The sdk imports `@crowdplay/engine` and `@crowdplay/themes` (types only). It never
 imports the app shell.

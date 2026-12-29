@@ -9,7 +9,7 @@
  * Like Quip and Fill, it scores nothing itself and shows only a count on the big
  * screen; the verses are withheld until they're performed in the vote round.
  */
-import { type ResultsFragment, defineBlock, z } from '@doot-games/sdk'
+import { type ResultsFragment, defineBlock, z } from '@crowdplay/sdk'
 import BarsHost from './BarsHost.vue'
 import BarsPlayer from './BarsPlayer.vue'
 

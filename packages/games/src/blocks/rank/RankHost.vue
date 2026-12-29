@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import type { RelayValue, RoundState } from '@doot-games/engine'
-import { VoteBars, WinnerBoard } from '@doot-games/ui'
+import type { RelayValue, RoundState } from '@crowdplay/engine'
+import { VoteBars, WinnerBoard } from '@crowdplay/ui'
 import { computed } from 'vue'
 import { type RankContent, type RankInput, avgPlaceNote, consensus, place } from './block'
 

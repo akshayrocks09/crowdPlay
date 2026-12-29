@@ -8,8 +8,8 @@
  * Each play draws a fresh set of initials from a large pool (`buildConfig`,
  * seeded by the room code) so no two rooms get the same game.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { quipBlock } from '../../blocks/quip/block'
 import { voteBlock } from '../../blocks/vote/block'
 import { promptFromRow } from '../../runtime/decks'

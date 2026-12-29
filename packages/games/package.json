@@ -1,5 +1,5 @@
 {
-  "name": "@doot-games/games",
+  "name": "@crowdplay/games",
   "version": "0.0.0",
   "description": "First-party CrowdPlay game plugins (VoteBox, and more).",
   "license": "MIT",
@@ -15,10 +15,10 @@
     "typecheck": "vue-tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "@doot-games/engine": "workspace:*",
-    "@doot-games/sdk": "workspace:*",
-    "@doot-games/themes": "workspace:*",
-    "@doot-games/ui": "workspace:*",
+    "@crowdplay/engine": "workspace:*",
+    "@crowdplay/sdk": "workspace:*",
+    "@crowdplay/themes": "workspace:*",
+    "@crowdplay/ui": "workspace:*",
     "obscenity": "^0.4.6",
     "three": "0.184.0"
   },

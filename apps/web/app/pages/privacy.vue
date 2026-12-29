@@ -88,7 +88,7 @@ const updated = 'June 2, 2026'
         <p>
           Delete any saved game yourself from Your Games. To delete your whole account and the games tied to
           it, or to ask what we hold about you, open an issue on our
-          <a href="https://github.com/akshayrocks09/doot-games/issues" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/akshayrocks09/crowdplay/issues" target="_blank" rel="noopener">GitHub</a>
           and we will take care of it.
         </p>
       </section>
@@ -103,7 +103,7 @@ const updated = 'June 2, 2026'
 
       <p class="contact">
         Questions: open an issue on our
-        <a href="https://github.com/akshayrocks09/doot-games/issues" target="_blank" rel="noopener">GitHub</a>.
+        <a href="https://github.com/akshayrocks09/crowdplay/issues" target="_blank" rel="noopener">GitHub</a>.
       </p>
     </div>
   </main>

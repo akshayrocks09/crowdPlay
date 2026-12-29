@@ -5,9 +5,9 @@
  * game state, the audio) lives in the `useQuizShow` composable, and the outcome
  * rules in `logic.ts`. This file is just the stage and the lobby controls.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GamePlugin } from '@doot-games/sdk'
-import { ConfettiBurst, DButton, RoomTicket, RosterChips } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GamePlugin } from '@crowdplay/sdk'
+import { ConfettiBurst, DButton, RoomTicket, RosterChips } from '@crowdplay/ui'
 import { type Ref, computed, inject, ref } from 'vue'
 import GameResults from '../../runtime/GameResults.vue'
 import { CAST_DEFS, chalice, dieFace, doll, ghostDoll, poisonTok, villain, wheelSVG } from './cast'

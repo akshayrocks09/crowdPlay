@@ -16,7 +16,7 @@
  * couplet leads differ room to room. The performance/beat are decorative; the
  * tournament runs (silently) where TTS or audio is unavailable.
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import { barsBlock } from '../../blocks/bars/block'
 import { seededShuffle } from '../../runtime/derive'
 import CircuitCypherHost from './Host.vue'

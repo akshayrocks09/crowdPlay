@@ -15,8 +15,8 @@ import {
   type Unsubscribe,
   RoomRuntime,
   addr,
-} from '@doot-games/engine'
-import type { GameComposition, ScorePlayer } from '@doot-games/sdk'
+} from '@crowdplay/engine'
+import type { GameComposition, ScorePlayer } from '@crowdplay/sdk'
 import { afterEach, describe, expect, it } from 'vitest'
 import { custom } from '../games/custom'
 import { buildDeriveContent, buildRevealSummary } from './derive'

@@ -21,7 +21,7 @@
  * imports) so it can run anywhere; the editor validates the result against each
  * block's schema.
  */
-import { PROMPT_MAX, type DeckUse, type RoundInstance } from '@doot-games/sdk'
+import { PROMPT_MAX, type DeckUse, type RoundInstance } from '@crowdplay/sdk'
 import { parseBoard } from './blocks/survey/logic'
 import { DEFAULT_TIERS } from './blocks/tier/logic'
 import { parseSheet } from './runtime/sheet'

@@ -1,4 +1,4 @@
-import type { ScorePlayer } from '@doot-games/sdk'
+import type { ScorePlayer } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { type TierContent, type TierInput, tierBlock } from './block'
 import {

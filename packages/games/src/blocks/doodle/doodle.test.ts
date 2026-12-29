@@ -1,4 +1,4 @@
-import type { DeriveSource, ScorePlayer } from '@doot-games/sdk'
+import type { DeriveSource, ScorePlayer } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { doodleChain } from '../../games/doodle-chain'
 import { type DoodleContent, type DoodleRecap, type DoodleSecret, doodleBlock } from './block'

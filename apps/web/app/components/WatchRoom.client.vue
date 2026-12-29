@@ -5,9 +5,9 @@
  * WebRTC broadcast, and shows the live screen with a fullscreen toggle and a
  * responsive fit. This is the popout target and the standalone spectator page.
  */
-import { createClaspRelay } from '@doot-games/engine'
-import { provideDootRoom, useDootRoom } from '@doot-games/engine/vue'
-import { type ViewerState, createViewer, webrtcSupported } from '@doot-games/games'
+import { createClaspRelay } from '@crowdplay/engine'
+import { provideDootRoom, useDootRoom } from '@crowdplay/engine/vue'
+import { type ViewerState, createViewer, webrtcSupported } from '@crowdplay/games'
 import { onScopeDispose, ref, shallowRef, watch } from 'vue'
 
 const props = defineProps<{ room: string }>()

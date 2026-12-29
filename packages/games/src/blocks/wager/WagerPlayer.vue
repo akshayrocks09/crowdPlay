@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /** Phone input for a Wager round: pick a bet tier, then pick an answer. A correct
  *  answer adds your bet; a wrong one subtracts it. */
-import { OptionGrid } from '@doot-games/ui'
+import { OptionGrid } from '@crowdplay/ui'
 import { BET_TIERS, type WagerContent, type WagerInput } from './block'
 
 const props = defineProps<{ content: WagerContent; modelValue: WagerInput; disabled?: boolean }>()

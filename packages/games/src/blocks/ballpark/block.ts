@@ -9,7 +9,7 @@
  * flat bullseye bonus to the closest (every guess tied for closest gets it). So "how many ridges on a quarter?"
  * and "how far is the moon in km?" both score sensibly without tuning.
  */
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import {
   type BlockResultsContext,
   type ResultsFragment,
@@ -17,7 +17,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import { BASE_POINTS, aggregateMultiplier } from '../scoring'
 import BallparkHost from './BallparkHost.vue'
 import BallparkPlayer from './BallparkPlayer.vue'

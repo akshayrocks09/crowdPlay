@@ -15,8 +15,8 @@
  * maps every input (touch id, the phone's own gamepad, or a host gamepad) through
  * the pure, tested console table in `logic.ts` to an EmulatorJS input.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GamePlugin } from '@doot-games/sdk'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GamePlugin } from '@crowdplay/sdk'
 import {
   ConnChip,
   DButton,
@@ -24,7 +24,7 @@ import {
   QrCode,
   RoomTicket,
   createGamepadBridge,
-} from '@doot-games/ui'
+} from '@crowdplay/ui'
 import { computed, onMounted, onUnmounted, reactive, ref, watch } from 'vue'
 import { type EmulatorController, createEmulator } from './emulator'
 import { serveStream, webrtcSupported } from './stream'

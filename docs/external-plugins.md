@@ -119,9 +119,9 @@ A runnable starter lives in [`examples/external-plugin/`](../examples/external-p
 
 ## Where the code lives (flexible, no core bloat)
 
-- **In the monorepo:** the contract (`@doot-games/sdk`, exists), a future
-  `@doot-games/plugin-bridge` (the protocol + host iframe manager + plugin-side
-  `connectToHost`), and `@doot-games/plugin-dev` + `create-doot-game` (the harness).
+- **In the monorepo:** the contract (`@crowdplay/sdk`, exists), a future
+  `@crowdplay/plugin-bridge` (the protocol + host iframe manager + plugin-side
+  `connectToHost`), and `@crowdplay/plugin-dev` + `create-doot-game` (the harness).
 - **Outside the monorepo:** the plugins themselves. They depend only on the public
   contract + bridge packages and ship their own bundle. CrowdPlay loads them by URL.
 
@@ -149,14 +149,14 @@ contained, zero core bloat) and graduate to real packages when Phase 1 lands.
   CrowdPlay's auth cookies are host-only (no `crossSubDomainCookies`, no `.crowdplay.app`
   cookie domain). DNS A record → the `doot-prod` droplet is **live**; `docker/Caddyfile`
   serves it as a static, locked-down origin (the CSP above), never proxied to the app.
-- ✅ `bridge.ts` graduated to `@doot-games/plugin-bridge` (Zod protocol + host/plugin
+- ✅ `bridge.ts` graduated to `@crowdplay/plugin-bridge` (Zod protocol + host/plugin
   transport cores, unit-tested, hardened: source-pinned handshake, flood/size/phase
   enforcement, protocol versioning). The `examples/external-plugin/` harness is synced
   to the hardened bridge and now **actually runs** end-to-end (`npx vite` →
   `/dev-host.html`) - it had two latent blockers (zod not resolvable from the folder,
   and the null-origin frame couldn't load modules without CORS), both fixed.
 - ⏳ Phase 0–1 remaining: serve the real host shell from the origin (`file_server`,
-  swapping today's placeholder `respond`) + `@doot-games/plugin-dev` + `create-doot-game`.
+  swapping today's placeholder `respond`) + `@crowdplay/plugin-dev` + `create-doot-game`.
 - ⏳ Phases 2–4 (registration, registry, review) follow.
 
 The full authoring picture (tiers 0–3, the `@vue/repl` editor, the canvas block, the

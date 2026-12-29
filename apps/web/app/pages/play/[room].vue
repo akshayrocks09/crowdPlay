@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { RoomRuntime, addr, createClaspRelay } from '@doot-games/engine'
-import { DootLogo, JoinForm } from '@doot-games/ui'
+import { RoomRuntime, addr, createClaspRelay } from '@crowdplay/engine'
+import { DootLogo, JoinForm } from '@crowdplay/ui'
 import { ref } from 'vue'
 
 const route = useRoute()

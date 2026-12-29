@@ -1,4 +1,4 @@
-# @doot-games/ui
+# @crowdplay/ui
 
 The shared, theme-aware Vue component library. Every component reads its colors,
 fonts, and radii from the active theme's CSS custom properties.
@@ -24,6 +24,6 @@ fonts, and radii from the active theme's CSS custom properties.
   the `ControllerLayout` schema + `defineLayout`, and `createGamepadBridge`). The
   controls emit the logical-input contract so touch and a physical gamepad are
   interchangeable. See [`docs/controller-kit.md`](../../docs/controller-kit.md).
-- `@doot-games/ui/styles.css` - the design-system stylesheet.
+- `@crowdplay/ui/styles.css` - the design-system stylesheet.
 
 CSS-first animation; Pixi (via `vue3-pixi`/imperative fallback) only for canvas work.

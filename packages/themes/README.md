@@ -1,4 +1,4 @@
-# @doot-games/themes
+# @crowdplay/themes
 
 The design system as data: six theme token packs and CSS generation.
 
@@ -13,6 +13,6 @@ The design system as data: six theme token packs and CSS generation.
   surfaces (`contrast.ts`, `readableOn`). Print TEXT in the `-text` token; use the raw
   `--c1` for fills (bars, avatars, chips). A pastel accent is a fine fill and an
   unreadable score.
-- `@doot-games/themes/base.css` - the base stylesheet.
+- `@crowdplay/themes/base.css` - the base stylesheet.
 
 Ported from `doot-mockup.html`, the canonical design source.

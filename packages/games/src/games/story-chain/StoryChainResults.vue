@@ -6,7 +6,7 @@
  * the big screen (full) and phones (compact); no leaderboard (the game is unscored).
  */
 import { computed } from 'vue'
-import type { StandardResults } from '@doot-games/sdk'
+import type { StandardResults } from '@crowdplay/sdk'
 import type { ChainlineRecap } from '../../blocks/chainline/block'
 
 const props = withDefaults(

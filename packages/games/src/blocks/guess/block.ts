@@ -2,7 +2,7 @@
  * Guess block, `multiple-choice`. Show a prompt/image, give options, one is
  * correct (withheld until reveal). Contributes a leaderboard of correct guesses.
  */
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import {
   type BlockResultsContext,
   type ResultsFragment,
@@ -10,7 +10,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import GuessHost from './GuessHost.vue'
 import GuessPlayer from './GuessPlayer.vue'
 import GuessReveal from './GuessReveal.vue'

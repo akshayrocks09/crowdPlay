@@ -1,5 +1,5 @@
 /**
- * @doot-games/plugin-bridge - the typed, Zod-validated postMessage bridge between
+ * @crowdplay/plugin-bridge - the typed, Zod-validated postMessage bridge between
  * CrowdPlay (host) and an untrusted, sandboxed game plugin. The production graduation of
  * the reference implementation in examples/external-plugin/bridge.ts. See
  * docs/external-plugins.md and docs/plugin-authoring-roadmap.md.

@@ -7,7 +7,7 @@
  *
  * The runtime is framework-agnostic: it keeps plain state, mutates it in
  * response to relay messages and local actions, and notifies listeners. The Vue
- * binding (`@doot-games/engine/vue`) mirrors this into refs.
+ * binding (`@crowdplay/engine/vue`) mirrors this into refs.
  */
 import {
   addr,

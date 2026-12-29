@@ -5,12 +5,12 @@
  * its own components. The engine STILL handles the relay, the room, the
  * phase/round state machine, late joiners, and reconnect, your views just read
  * reactive state and call actions via `injectDootRoom()` from
- * `@doot-games/engine/vue`. See the three .vue files in this folder.
+ * `@crowdplay/engine/vue`. See the three .vue files in this folder.
  *
  * This "Tap Battle" is a one-round reaction game: when voting opens, everyone taps
  * as fast as they can; the host ends it and the most taps wins. It uses no blocks.
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import TapHost from './TapHost.vue'
 import TapPlayer from './TapPlayer.vue'
 import TapResults from './TapResults.vue'

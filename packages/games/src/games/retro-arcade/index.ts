@@ -10,7 +10,7 @@
  * can be deep-linked (`?rom=...&core=...`) and shared. Non-threaded cores only, so
  * it needs no cross-origin-isolation headers.
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import { arcadeBlock } from '../../blocks/arcade/block'
 import RetroArcadeAudience from './Audience.vue'
 import RetroArcadeHost from './Host.vue'

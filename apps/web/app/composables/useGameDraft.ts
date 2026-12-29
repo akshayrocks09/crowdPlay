@@ -1,4 +1,4 @@
-import type { GameComposition } from '@doot-games/sdk'
+import type { GameComposition } from '@crowdplay/sdk'
 
 /**
  * The handoff from the editor to the host. The editor stows the authored

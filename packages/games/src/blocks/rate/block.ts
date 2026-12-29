@@ -13,7 +13,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import RateHost from './RateHost.vue'
 import RatePlayer from './RatePlayer.vue'
 import RateReveal from './RateReveal.vue'

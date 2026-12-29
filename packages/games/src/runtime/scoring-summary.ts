@@ -7,7 +7,7 @@
  * rounds all score nothing (or a custom-flow game) returns an empty list, and
  * the caller can hide the section.
  */
-import type { GameComposition, GamePlugin } from '@doot-games/sdk'
+import type { GameComposition, GamePlugin } from '@crowdplay/sdk'
 import { getBlock } from './derive'
 
 export function scoringSummary(plugin: GamePlugin, config: GameComposition | null): string[] {

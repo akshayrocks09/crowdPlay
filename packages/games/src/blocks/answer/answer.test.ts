@@ -1,4 +1,4 @@
-import type { BlockResultsContext, RevealContext, ScorePlayer } from '@doot-games/sdk'
+import type { BlockResultsContext, RevealContext, ScorePlayer } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { type AnswerContent, type AnswerInput, type AnswerRevealSummary, answerBlock } from './block'
 

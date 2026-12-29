@@ -4,8 +4,8 @@
  * from the room (the options are the lobby, not authored content). The chosen
  * player's name is captured on the vote so they stay named even if they leave.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { OptionGrid } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { OptionGrid } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { MostLikelyContent, MostLikelyInput } from './block'
 

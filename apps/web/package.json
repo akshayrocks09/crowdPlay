@@ -1,5 +1,5 @@
 {
-  "name": "@doot-games/web",
+  "name": "@crowdplay/web",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -12,11 +12,11 @@
     "typecheck": "nuxi typecheck"
   },
   "dependencies": {
-    "@doot-games/engine": "workspace:*",
-    "@doot-games/games": "workspace:*",
-    "@doot-games/sdk": "workspace:*",
-    "@doot-games/themes": "workspace:*",
-    "@doot-games/ui": "workspace:*",
+    "@crowdplay/engine": "workspace:*",
+    "@crowdplay/games": "workspace:*",
+    "@crowdplay/sdk": "workspace:*",
+    "@crowdplay/themes": "workspace:*",
+    "@crowdplay/ui": "workspace:*",
     "@libsql/client": "^0.17.3",
     "@libsql/kysely-libsql": "^0.4.1",
     "@node-rs/argon2": "^2.0.2",

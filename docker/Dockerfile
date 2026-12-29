@@ -20,7 +20,7 @@ COPY apps ./apps
 RUN pnpm install --frozen-lockfile
 
 # Build the web app (engine/sdk/ui/themes/games are transpiled by Nuxt).
-RUN pnpm --filter @doot-games/web build
+RUN pnpm --filter @crowdplay/web build
 
 # Stage libSQL's prebuilt native addon. Nitro bundles its JS wrapper but not the
 # platform binary; copy it into the server output in the run stage below.

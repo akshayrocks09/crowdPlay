@@ -5,7 +5,7 @@
  * rest wait); on a guess round only the clue-giver gets a per-player "watch" view, so
  * a guesser falls back to the shared derived content (no `isGiver`) and sees the dial.
  */
-import { SpectrumDial } from '@doot-games/ui'
+import { SpectrumDial } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { WavelengthInput, WavelengthSecret } from './block'
 

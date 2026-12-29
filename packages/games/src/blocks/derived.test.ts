@@ -5,7 +5,7 @@
  * them in the editor still produces content the schema accepts.
  */
 import { describe, expect, it } from 'vitest'
-import type { AnyBlock } from '@doot-games/sdk'
+import type { AnyBlock } from '@crowdplay/sdk'
 import { builtinPlugins } from '../registry'
 
 const blocks = new Map<string, AnyBlock>()

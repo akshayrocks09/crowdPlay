@@ -9,8 +9,8 @@
  * `threshold` + `actual` number to derive it. The correct side is withheld from
  * non-owners (the guess block's redaction), so a saved game never leaks answers.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { guessBlock } from '../../blocks/guess/block'
 import { overUnderFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

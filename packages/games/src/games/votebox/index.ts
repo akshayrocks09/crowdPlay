@@ -3,10 +3,10 @@
  * and Rate rounds. It composes the guess and rate blocks; it does not own any
  * views or scoring of its own.
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import { guessBlock } from '../../blocks/guess/block'
 import { rateBlock } from '../../blocks/rate/block'
-import type { RoundInstance } from '@doot-games/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 
 const categories = [
   { id: 'art', label: 'Art Style' },

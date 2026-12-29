@@ -9,8 +9,8 @@
  * carry display metadata (description, tags, cover image) and a `forkable` flag
  * letting others copy a game into their own editor.
  */
-import { REDACTION_RULES, isKnownPlugin, redactDecks } from '@doot-games/games/catalog'
-import { z } from '@doot-games/sdk'
+import { REDACTION_RULES, isKnownPlugin, redactDecks } from '@crowdplay/games/catalog'
+import { z } from '@crowdplay/sdk'
 import { and, desc, eq, inArray, or } from 'drizzle-orm'
 import { type Visibility, bookmarks, games, useDb } from './db'
 import { loadDecksForServe } from './decks-repo'

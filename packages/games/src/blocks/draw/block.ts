@@ -1,11 +1,11 @@
 /**
  * Draw block, players sketch in response to a prompt; the host fills the big
  * screen with everyone's drawings as they come in. No right answer (no
- * withholding). Drawings travel as normalized vector strokes over the relay,  * small, replayable, and renderable at any size (see @doot-games/ui's draw
+ * withholding). Drawings travel as normalized vector strokes over the relay,  * small, replayable, and renderable at any size (see @crowdplay/ui's draw
  * format). The Pixi surface lives in `DrawCanvas`; the host gallery uses SVG.
  */
-import { type BlockResultsContext, type ResultsFragment, defineBlock, promptText, z } from '@doot-games/sdk'
-import type { DrawValue } from '@doot-games/ui'
+import { type BlockResultsContext, type ResultsFragment, defineBlock, promptText, z } from '@crowdplay/sdk'
+import type { DrawValue } from '@crowdplay/ui'
 import DrawHost from './DrawHost.vue'
 import DrawPlayer from './DrawPlayer.vue'
 import DrawReveal from './DrawReveal.vue'

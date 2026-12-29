@@ -1,4 +1,4 @@
-import type { DeriveSource, ScorePlayer } from '@doot-games/sdk'
+import type { DeriveSource, ScorePlayer } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { storyChain } from '../../games/story-chain'
 import {

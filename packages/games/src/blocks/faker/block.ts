@@ -27,7 +27,7 @@ import {
   type ResultsFragment,
   defineBlock,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import FakerHost from './FakerHost.vue'
 import FakerPlayer from './FakerPlayer.vue'
 

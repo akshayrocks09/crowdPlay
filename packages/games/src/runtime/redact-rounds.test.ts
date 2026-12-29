@@ -1,4 +1,4 @@
-import type { GameComposition } from '@doot-games/sdk'
+import type { GameComposition } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { guessBlock } from '../blocks/guess/block'
 import { pollBlock, pollLeaders } from '../blocks/poll/block'

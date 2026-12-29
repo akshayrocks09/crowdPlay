@@ -51,8 +51,8 @@ A new game is just a manifest and a list of rounds.
 → [`examples/01-compose-blocks.ts`](../examples/01-compose-blocks.ts)
 
 ```ts
-import { defineGame } from '@doot-games/sdk'
-import { guessBlock, rateBlock } from '@doot-games/games'
+import { defineGame } from '@crowdplay/sdk'
+import { guessBlock, rateBlock } from '@crowdplay/games'
 
 export const myGame = defineGame({
   manifest: { id: 'my-game', name: 'My Game', version: '0.1.0', author: 'you', capabilities: ['timer'] },
@@ -93,7 +93,7 @@ defineGame({
 ```
 
 Custom views reach the live room with `injectDootRoom()` from
-`@doot-games/engine/vue`: reactive reads (`phase`, `round`, `players`, `me`,
+`@crowdplay/engine/vue`: reactive reads (`phase`, `round`, `players`, `me`,
 `results`), `room.submit(input)`, and host actions (`room.host.start/openVoting/
 lock/reveal/next/finish`, gated by `room.host.can(...)`).
 
@@ -226,7 +226,7 @@ published `StandardResults.recap`.
 ## 5. The editor (auto-form from your schema)
 
 Every block is authorable in the UI with **no editor code**. `/editor/<type>` seeds
-from a game's default composition; `@doot-games/ui`'s `SchemaForm` walks each
+from a game's default composition; `@crowdplay/ui`'s `SchemaForm` walks each
 block's `contentSchema` and renders a control per field (objects nest, arrays get
 add/remove/reorder, a discriminated union becomes a variant selector). A few
 field-name conventions get nicer controls for free:
@@ -279,7 +279,7 @@ optional account; hosting and playing never do. Each saved game has a visibility
 - **Pools:** add `buildConfig(seed)` to a `GamePlugin` to sample a fresh subset of a
   large pool each play. The host calls `buildConfig(roomCode)`, so a room is
   internally consistent across reconnects but differs from other rooms. Use
-  `seededShuffle(seed)` from `@doot-games/games` for a deterministic shuffle. (Way 3.)
+  `seededShuffle(seed)` from `@crowdplay/games` for a deterministic shuffle. (Way 3.)
 - **Markdown import:** the editor can build a whole game from a markdown spec. The
   standalone kinds are guess/answer/wager/poll/rank/rate/draw/buzzer/hivemind/
   mostlikely/ballpark/categories/survey/spectrum, plus the two-phase make blocks

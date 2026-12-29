@@ -6,8 +6,8 @@
  *
  * The prompts ship deliberately mild (party-safe). The host sets the tone.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { mostLikelyBlock } from '../../blocks/mostlikely/block'
 import { promptFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

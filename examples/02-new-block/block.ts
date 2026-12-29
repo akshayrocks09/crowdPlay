@@ -13,7 +13,7 @@
  * `update:modelValue`. The generic renderer owns the "Lock it in" button and
  * gates it on `isComplete`. `aggregate` is pure and unit-testable.
  */
-import { type BlockResultsContext, type ResultsFragment, defineBlock, z } from '@doot-games/sdk'
+import { type BlockResultsContext, type ResultsFragment, defineBlock, z } from '@crowdplay/sdk'
 import SliderHost from './SliderHost.vue'
 import SliderPlayer from './SliderPlayer.vue'
 

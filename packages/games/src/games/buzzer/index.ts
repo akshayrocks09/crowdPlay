@@ -2,7 +2,7 @@
  *  appears, the first correct buzz-in scores the most, and the stakes rise each
  *  round. Like Guess/Poll, it is a primitive single-block game (not a flagship),
  *  so it shows up in the "Build from blocks" row on Create. */
-import { type RoundInstance, defineGame } from '@doot-games/sdk'
+import { type RoundInstance, defineGame } from '@crowdplay/sdk'
 import { buzzerBlock } from '../../blocks/buzzer/block'
 
 // Three rounds with rising stakes; the author swaps in their own questions.

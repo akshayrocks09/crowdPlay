@@ -8,7 +8,7 @@
  * Used as both the block's HostDisplay and PlayerInput; the extra props those
  * call sites pass (inputs/state/answer/modelValue) are ignored (inheritAttrs off).
  */
-import { MediaFrame, useFitScale } from '@doot-games/ui'
+import { MediaFrame, useFitScale } from '@crowdplay/ui'
 import { computed, ref, shallowRef, watch } from 'vue'
 import type { SlideContent } from './block'
 

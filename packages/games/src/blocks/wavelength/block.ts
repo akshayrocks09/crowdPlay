@@ -25,7 +25,7 @@ import {
   type RevealContext,
   defineBlock,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import { chainOrder } from '../../runtime/chain'
 import { scoreWavelength } from './logic'
 import WavelengthHost from './WavelengthHost.vue'

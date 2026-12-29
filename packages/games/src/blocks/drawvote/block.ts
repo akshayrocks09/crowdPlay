@@ -17,8 +17,8 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
-import type { DrawValue } from '@doot-games/ui'
+} from '@crowdplay/sdk'
+import type { DrawValue } from '@crowdplay/ui'
 import { BASE_POINTS, aggregateMultiplier, pityPoints, sweepBonus, topVoted, voteSharePoints } from '../scoring'
 import { scaleReadTimer } from '../timing'
 import DrawVoteHost from './DrawVoteHost.vue'

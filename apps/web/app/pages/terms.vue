@@ -82,7 +82,7 @@ const updated = 'June 2, 2026'
 
       <p class="contact">
         Questions: open an issue on our
-        <a href="https://github.com/akshayrocks09/doot-games/issues" target="_blank" rel="noopener">GitHub</a>.
+        <a href="https://github.com/akshayrocks09/crowdplay/issues" target="_blank" rel="noopener">GitHub</a>.
       </p>
     </div>
   </main>

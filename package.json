@@ -10,8 +10,8 @@
     "node": ">=20.11"
   },
   "scripts": {
-    "dev": "pnpm --filter @doot-games/web dev",
-    "build": "pnpm -r --filter=!@doot-games/web run build && pnpm --filter @doot-games/web run build",
+    "dev": "pnpm --filter @crowdplay/web dev",
+    "build": "pnpm -r --filter=!@crowdplay/web run build && pnpm --filter @crowdplay/web run build",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "pnpm -r run typecheck",

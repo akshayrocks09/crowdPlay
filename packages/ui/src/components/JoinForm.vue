@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** The player join form: room code + display name, with validation. */
-import { isValidRoomCode } from '@doot-games/engine'
+import { isValidRoomCode } from '@crowdplay/engine'
 import { onMounted, ref } from 'vue'
 import DButton from './DButton.vue'
 

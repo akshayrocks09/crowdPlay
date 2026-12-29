@@ -4,8 +4,8 @@
  * authors withheld), then authors + closeness points at reveal. The closer to a
  * 50/50 split, the more the author scored.
  */
-import type { RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
+import type { RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
 import { computed } from 'vue'
 import type { SplitContent, SplitInput, SplitRevealSummary } from './block'
 

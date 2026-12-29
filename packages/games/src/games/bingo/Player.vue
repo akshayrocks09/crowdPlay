@@ -10,9 +10,9 @@
  * tap-the-tiny-cell race; the player's one action is to slam BINGO when a line completes,
  * which the host verifies independently.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GamePlugin } from '@doot-games/sdk'
-import { Icon } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GamePlugin } from '@crowdplay/sdk'
+import { Icon } from '@crowdplay/ui'
 import { computed, onMounted, ref, watch } from 'vue'
 import GameResults from '../../runtime/GameResults.vue'
 import { type BingoCard, buildCard, completedLines, freeIndex, isCovered } from './logic'

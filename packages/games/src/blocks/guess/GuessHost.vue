@@ -8,9 +8,9 @@
  * The question prompt and image are drawn by the shared host frame (GameHost),
  * so this owns only the board.
  */
-import type { RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { MediaFrame } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { MediaFrame } from '@crowdplay/ui'
 import { computed, ref } from 'vue'
 import type { GuessContent, GuessInput } from './block'
 

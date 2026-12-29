@@ -6,7 +6,7 @@
  * (what kind of word each is) plus a live count, so the room has something to watch
  * while everyone writes.
  */
-import type { RoundState } from '@doot-games/engine'
+import type { RoundState } from '@crowdplay/engine'
 import { computed } from 'vue'
 import type { FillContent, FillInput } from './block'
 

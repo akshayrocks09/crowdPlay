@@ -5,9 +5,9 @@
  * with the room's pick crowned. Names resolve from the roster, falling back to the
  * name captured on each vote.
  */
-import type { RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { Icon } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { MostLikelyContent, MostLikelyInput, MostLikelyRevealSummary } from './block'
 

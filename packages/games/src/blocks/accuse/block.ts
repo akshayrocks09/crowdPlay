@@ -24,7 +24,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import type { FakerAnswer, FakerContent, FakerInput } from '../faker/block'
 import { normalizeClue } from '../faker/block'
 import AccuseHost from './AccuseHost.vue'

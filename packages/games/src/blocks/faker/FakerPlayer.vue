@@ -6,7 +6,7 @@
  * write a one-word clue. Role is signalled with color + a shape + a text label
  * (never color alone), so it reads for everyone.
  */
-import { Icon } from '@doot-games/ui'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import { type FakerInput, type FakerSecret, normalizeClue } from './block'
 

@@ -1,4 +1,4 @@
-import type { GameComposition, GamePlugin, ScorePlayer } from '@doot-games/sdk'
+import type { GameComposition, GamePlugin, ScorePlayer } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { ballparkBlock } from '../blocks/ballpark/block'
 import { guessBlock } from '../blocks/guess/block'

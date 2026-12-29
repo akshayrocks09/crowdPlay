@@ -4,7 +4,7 @@
  * the answer key, hidden until reveal). At reveal it flips the "survey says" board:
  * each ranked answer, how many players found it, and its points.
  */
-import type { RoundState } from '@doot-games/engine'
+import type { RoundState } from '@crowdplay/engine'
 import { computed } from 'vue'
 import { type SurveyAnswer, type SurveyContent, type SurveyInput, scoreSurvey } from './logic'
 

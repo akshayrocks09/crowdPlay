@@ -6,11 +6,11 @@
  * random subset each play. The host calls `buildConfig(roomCode)`, so a room is
  * internally consistent (reconnect-safe) but no two rooms get the same game.
  *
- * `seededShuffle(seed)` is a deterministic shuffle exported from @doot-games/games.
+ * `seededShuffle(seed)` is a deterministic shuffle exported from @crowdplay/games.
  * This is exactly how Quip Clash / Mad Libs / Split the Room stay fresh.
  */
-import { guessBlock, seededShuffle } from '@doot-games/games'
-import { type GameComposition, defineGame } from '@doot-games/sdk'
+import { guessBlock, seededShuffle } from '@crowdplay/games'
+import { type GameComposition, defineGame } from '@crowdplay/sdk'
 
 interface Q {
   prompt: string

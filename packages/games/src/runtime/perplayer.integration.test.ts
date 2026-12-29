@@ -13,7 +13,7 @@ import {
   type Unsubscribe,
   RoomRuntime,
   addr,
-} from '@doot-games/engine'
+} from '@crowdplay/engine'
 import { afterEach, describe, expect, it } from 'vitest'
 
 class FakeHub {

@@ -1,8 +1,8 @@
 <script setup lang="ts">
 /** Shareable detail page for a saved game: what it is, who can do what with it. */
-import { gameCatalog } from '@doot-games/games/catalog'
-import { themeList } from '@doot-games/themes'
-import type { GameComposition } from '@doot-games/sdk'
+import { gameCatalog } from '@crowdplay/games/catalog'
+import { themeList } from '@crowdplay/themes'
+import type { GameComposition } from '@crowdplay/sdk'
 
 const route = useRoute()
 const id = computed(() => String(route.params.id))

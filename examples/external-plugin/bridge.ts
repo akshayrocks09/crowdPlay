@@ -7,7 +7,7 @@
  * DB, the host DOM, or the raw relay - it only receives redacted round state and may
  * `submit` one input.
  *
- * Mirrors `@doot-games/plugin-bridge` (the production package), kept self-contained
+ * Mirrors `@crowdplay/plugin-bridge` (the production package), kept self-contained
  * so the dev harness needs no platform packages. The production package additionally
  * enforces inbound flood/size limits and phase-gates `submit`; the security-critical
  * parts - null-origin sandbox, the source-pinned handshake, answer-withholding, and
@@ -15,7 +15,7 @@
  */
 // Zero-install: the dev harness loads zod from a CDN so `vite` needs no
 // node_modules in this folder and the import works inside the null-origin plugin
-// frame. The production package (@doot-games/plugin-bridge) imports the npm `zod`.
+// frame. The production package (@crowdplay/plugin-bridge) imports the npm `zod`.
 import { z } from 'https://esm.sh/zod@4.4.3'
 
 /** Bump the major on any breaking message change. Both sides exchange it so a

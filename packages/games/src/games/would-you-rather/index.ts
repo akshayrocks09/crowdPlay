@@ -7,8 +7,8 @@
  * Deck-feedable: attach a deck with two choice columns (e.g. `a`/`b`) and the host
  * plays your dilemmas instead of the built-in pool.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { pollBlock } from '../../blocks/poll/block'
 import { binaryFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

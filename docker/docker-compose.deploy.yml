@@ -16,7 +16,7 @@ services:
     # The deploy job sets DOOT_IMAGE_TAG to the commit sha it is shipping, so the
     # previous sha is still on disk to roll back to. A manual `docker compose up -d`
     # without it falls back to :latest (= the most recent successful build).
-    image: ghcr.io/akshayrocks09/doot-games:${DOOT_IMAGE_TAG:-latest}
+    image: ghcr.io/akshayrocks09/crowdplay:${DOOT_IMAGE_TAG:-latest}
     restart: unless-stopped
     env_file: .env
     environment:

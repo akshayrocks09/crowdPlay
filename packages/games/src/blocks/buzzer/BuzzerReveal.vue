@@ -5,8 +5,8 @@
  * correct answerer, their phone DINGS and celebrates "you buzzed in first!" so
  * the team can spot who it was in the room.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { Icon, playDing } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { Icon, playDing } from '@crowdplay/ui'
 import { computed, onMounted } from 'vue'
 import type { BuzzerContent, BuzzerInput, BuzzerRevealSummary } from './block'
 

@@ -16,7 +16,7 @@
  * before the room plays a whole quiz for nothing.
  */
 import { describe, expect, it } from 'vitest'
-import type { GameComposition, ScorePlayer } from '@doot-games/sdk'
+import type { GameComposition, ScorePlayer } from '@crowdplay/sdk'
 import { guessBlock } from '../blocks/guess/block'
 import { REDACTION_RULES } from '../catalog'
 import { gameAnswerKeys, roundsMissingAnswerKey, scoreGame } from './derive'

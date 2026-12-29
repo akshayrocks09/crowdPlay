@@ -117,7 +117,7 @@ default for `user.name`), because users can finally set a real display name.
   `/api/users/<id>`).
 - Real browser: sign in → set name/avatar/bio → view `/u/<id>` → see the public games;
   byline on `/g/<id>` links to the profile. Screenshot at 390px + 1440px, 0 overflow.
-- `pnpm test && pnpm -r typecheck && pnpm --filter @doot-games/web build`.
+- `pnpm test && pnpm -r typecheck && pnpm --filter @crowdplay/web build`.
 
 ### Effort
 ~Medium+. Two things to de-risk first: (1) the better-auth `username` plugin migrates

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { themeList } from '@doot-games/themes'
-import { DootLogo, SiteFooter, ThemeProvider } from '@doot-games/ui'
+import { themeList } from '@crowdplay/themes'
+import { DootLogo, SiteFooter, ThemeProvider } from '@crowdplay/ui'
 
 const theme = useState('doot-theme', () => 'doot')
 const route = useRoute()

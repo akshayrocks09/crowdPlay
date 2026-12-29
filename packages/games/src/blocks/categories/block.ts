@@ -6,7 +6,7 @@
  * that category). Uniqueness uses the shared P1 fold. Correct-style scoring, so it
  * works with teams + the running standings.
  */
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import {
   type BlockResultsContext,
   type ResultsFragment,
@@ -14,7 +14,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import CategoriesHost from './CategoriesHost.vue'
 import CategoriesPlayer from './CategoriesPlayer.vue'
 import CategoriesReveal from './CategoriesReveal.vue'

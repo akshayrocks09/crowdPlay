@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { RankList } from '@doot-games/ui'
+import { RankList } from '@crowdplay/ui'
 import type { RankContent, RankInput } from './block'
 
 defineProps<{ content: RankContent; modelValue: RankInput; disabled?: boolean }>()

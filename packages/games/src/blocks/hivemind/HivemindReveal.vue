@@ -3,7 +3,7 @@
  * Phone reveal for a Hivemind round: tells the player on THEIR screen how well
  * they read the room, instead of only pointing at the big screen.
  */
-import { Icon } from '@doot-games/ui'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import { type HivemindContent, type HivemindInput, type HivemindRevealSummary, hiveKey } from './block'
 

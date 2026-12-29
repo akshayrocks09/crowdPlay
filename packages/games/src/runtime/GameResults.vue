@@ -9,8 +9,8 @@
  * leaderboard (the winners) is the first page when the game scores; poll/rank
  * games have no scored winner, so they open on the first breakdown.
  */
-import type { StandardResults } from '@doot-games/sdk'
-import { ConfettiBurst, Leaderboard, StatStrip, VoteBars, WinnerBoard, teamColor } from '@doot-games/ui'
+import type { StandardResults } from '@crowdplay/sdk'
+import { ConfettiBurst, Leaderboard, StatStrip, VoteBars, WinnerBoard, teamColor } from '@crowdplay/ui'
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import { distributionToBars } from './derive'
 import { type PageLimits, type Slide, barsFit, distSlides, hasBars, isPodium, podiumEntries, podiumFit } from './slides'

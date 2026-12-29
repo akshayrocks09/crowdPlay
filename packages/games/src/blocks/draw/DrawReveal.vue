@@ -4,8 +4,8 @@
  * phone ("here's what you made"), so the second-screen player gets a little payoff
  * even though the shared gallery lives on the big screen.
  */
-import { DrawThumb } from '@doot-games/ui'
-import type { DrawValue } from '@doot-games/ui'
+import { DrawThumb } from '@crowdplay/ui'
+import type { DrawValue } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { DrawContent } from './block'
 

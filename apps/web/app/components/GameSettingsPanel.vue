@@ -6,7 +6,7 @@
  * value via v-model, emitting `undefined` when nothing is set so an untouched game
  * carries no settings object. The host can still override any of these live.
  */
-import type { GameSettings, ResultsSection } from '@doot-games/sdk'
+import type { GameSettings, ResultsSection } from '@crowdplay/sdk'
 import { computed } from 'vue'
 
 const props = defineProps<{ modelValue?: GameSettings }>()

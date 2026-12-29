@@ -8,8 +8,8 @@
  * To ship it: save this under packages/games/src/games/, then register it
  * (see examples/README.md → "Registering a game").
  */
-import { guessBlock, rateBlock } from '@doot-games/games'
-import { defineGame } from '@doot-games/sdk'
+import { guessBlock, rateBlock } from '@crowdplay/games'
+import { defineGame } from '@crowdplay/sdk'
 
 export const characterNight = defineGame({
   manifest: {

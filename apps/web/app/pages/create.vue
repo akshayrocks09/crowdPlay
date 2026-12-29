@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { flagshipGames } from '@doot-games/games/catalog'
-import { GameCover, GameTypeIcon } from '@doot-games/ui'
+import { flagshipGames } from '@crowdplay/games/catalog'
+import { GameCover, GameTypeIcon } from '@crowdplay/ui'
 
 // The Custom builder is the centerpiece: it's the one editor that can mix any round
 // type, so it's the headline action (and the home of the markdown importer). The

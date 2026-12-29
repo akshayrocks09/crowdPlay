@@ -6,9 +6,9 @@
  * it in the editor to customize/remix. Clicking a discovery card lands here; the
  * card's own "Host now" affordance still skips straight to /host/<id>.
  */
-import { gameCatalog } from '@doot-games/games/catalog'
-import { getPlugin } from '@doot-games/games'
-import { GameCover } from '@doot-games/ui'
+import { gameCatalog } from '@crowdplay/games/catalog'
+import { getPlugin } from '@crowdplay/games'
+import { GameCover } from '@crowdplay/ui'
 import { computed } from 'vue'
 
 const route = useRoute()

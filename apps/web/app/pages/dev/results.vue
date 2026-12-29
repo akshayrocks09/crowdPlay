@@ -9,8 +9,8 @@
  * the board can be judged against all of them at once. Visual QA only; not linked
  * from navigation. See `docs/architecture.md`.
  */
-import { GameResults } from '@doot-games/games'
-import type { StandardResults } from '@doot-games/sdk'
+import { GameResults } from '@crowdplay/games'
+import type { StandardResults } from '@crowdplay/sdk'
 import { computed, ref } from 'vue'
 
 useHead({ title: 'Results gallery, dev showcase' })

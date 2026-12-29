@@ -16,9 +16,9 @@
  * The performance is decorative: the round still runs (silently) where TTS or audio
  * is unavailable, and the engine remains the sole authority over the round lifecycle.
  */
-import { type RelayValue, isEligible } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GameComposition, GamePlugin, ScorePlayer } from '@doot-games/sdk'
+import { type RelayValue, isEligible } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GameComposition, GamePlugin, ScorePlayer } from '@crowdplay/sdk'
 import {
   type ArenaAudio,
   ComedyStage,
@@ -37,7 +37,7 @@ import {
   speakVox,
   speechLooksSilent,
   warmUpSpeech,
-} from '@doot-games/ui'
+} from '@crowdplay/ui'
 import { type Ref, computed, inject, onMounted, onUnmounted, ref, shallowRef, watch } from 'vue'
 import GameResults from '../../runtime/GameResults.vue'
 import { getBlock, scoreGame } from '../../runtime/derive'

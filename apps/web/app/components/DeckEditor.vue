@@ -6,7 +6,7 @@
  * image-typed columns (durable, via the presigned-PUT path). Self-contained: the
  * `/decks/new` and `/decks/[id]/edit` pages mount it; it owns its save (POST / PUT).
  */
-import { parseSheet } from '@doot-games/games'
+import { parseSheet } from '@crowdplay/games'
 import { computed, ref } from 'vue'
 
 type ColType = 'text' | 'image' | 'number'

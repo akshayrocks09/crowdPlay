@@ -6,7 +6,7 @@
  * for the selected round and applies the emitted { draw, bindings }. Resolution +
  * same-row correlation happen at host time (resolveComposition).
  */
-import type { AnyBlock, DeckColumn, DeckUse, RoundInstance } from '@doot-games/sdk'
+import type { AnyBlock, DeckColumn, DeckUse, RoundInstance } from '@crowdplay/sdk'
 import { computed } from 'vue'
 
 // `refColumns` carries the columns of any *linked* (library `{ ref }`) deck, fetched

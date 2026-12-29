@@ -10,11 +10,11 @@
  * engine's `room.host.nextGame`. Custom-flow games (their own Host + /x/ state) are
  * excluded, since nextGame only resets the engine, not their bespoke state.
  */
-import { createClaspRelay } from '@doot-games/engine'
-import { provideDootRoom, useDootRoom } from '@doot-games/engine/vue'
-import { GameHost, getPlugin, listPlugins } from '@doot-games/games'
-import type { GamePlugin, StandardResults } from '@doot-games/sdk'
-import { DootLogo, Stage } from '@doot-games/ui'
+import { createClaspRelay } from '@crowdplay/engine'
+import { provideDootRoom, useDootRoom } from '@crowdplay/engine/vue'
+import { GameHost, getPlugin, listPlugins } from '@crowdplay/games'
+import type { GamePlugin, StandardResults } from '@crowdplay/sdk'
+import { DootLogo, Stage } from '@crowdplay/ui'
 import { computed, onMounted, onScopeDispose, reactive, ref, watch } from 'vue'
 
 // `gameIds`: a saved playlist's lineup (from /host/playlist/[id]); when given, the

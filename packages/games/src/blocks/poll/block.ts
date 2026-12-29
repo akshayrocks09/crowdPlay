@@ -10,7 +10,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import PollHost from './PollHost.vue'
 import PollPlayer from './PollPlayer.vue'
 import PollReveal from './PollReveal.vue'

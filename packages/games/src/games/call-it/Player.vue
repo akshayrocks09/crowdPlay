@@ -7,9 +7,9 @@
  * selection, the locked-screen confirmation, and the result narration all survive a
  * reconnect, honoring the platform's reconnect-by-name promise. The host scores.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GamePlugin } from '@doot-games/sdk'
-import { Icon } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GamePlugin } from '@crowdplay/sdk'
+import { Icon } from '@crowdplay/ui'
 import { computed, onMounted, ref } from 'vue'
 import GameResults from '../../runtime/GameResults.vue'
 import type { CallState, LeaderRow } from './logic'

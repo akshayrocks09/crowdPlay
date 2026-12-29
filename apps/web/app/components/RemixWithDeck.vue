@@ -13,7 +13,7 @@
  * host re-runs buildConfig over the deck rows. Self-contained: reuses /api/decks +
  * /api/games + the host route.
  */
-import { deckMatchesPool, getPlugin, poolStarter } from '@doot-games/games'
+import { deckMatchesPool, getPlugin, poolStarter } from '@crowdplay/games'
 import { computed, ref } from 'vue'
 
 const props = defineProps<{ pluginId: string; gameName: string }>()

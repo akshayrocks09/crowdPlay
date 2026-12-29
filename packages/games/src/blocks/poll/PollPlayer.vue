@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { OptionGrid } from '@doot-games/ui'
+import { OptionGrid } from '@crowdplay/ui'
 import type { PollContent, PollInput } from './block'
 
 defineProps<{ content: PollContent; modelValue: PollInput; disabled?: boolean }>()

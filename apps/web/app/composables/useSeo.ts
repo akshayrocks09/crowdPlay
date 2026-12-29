@@ -1,4 +1,4 @@
-import { FLAGSHIP_COVERS } from '@doot-games/ui'
+import { FLAGSHIP_COVERS } from '@crowdplay/ui'
 /**
  * Per-page Open Graph / Twitter metadata so links unfurl with a title, description,
  * and preview image. Resolves relative paths to absolute URLs (scrapers require

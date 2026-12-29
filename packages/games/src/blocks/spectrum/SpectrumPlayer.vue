@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /** Phone input for a Spectrum round: drag the dial to place the subject between the
  *  two poles. You score by landing near the room's consensus. */
-import { SpectrumDial } from '@doot-games/ui'
+import { SpectrumDial } from '@crowdplay/ui'
 import type { SpectrumContent, SpectrumInput } from './logic'
 
 defineProps<{ content: SpectrumContent; modelValue: SpectrumInput; disabled?: boolean }>()

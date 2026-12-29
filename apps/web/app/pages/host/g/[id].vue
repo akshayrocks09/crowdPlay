@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** Host a saved game by id: fetch its composition, then run the host room. */
-import type { GameComposition } from '@doot-games/sdk'
+import type { GameComposition } from '@crowdplay/sdk'
 
 const route = useRoute()
 const id = computed(() => String(route.params.id))

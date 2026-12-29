@@ -10,7 +10,7 @@
  *   BASE_URL=http://localhost:3100 HEADLESS=25 SHOTS=1
  */
 import { chromium } from 'playwright'
-import { createClaspRelay, createRoom } from '@doot-games/engine'
+import { createClaspRelay, createRoom } from '@crowdplay/engine'
 
 const _log = console.log.bind(console)
 console.log = (...a) => {

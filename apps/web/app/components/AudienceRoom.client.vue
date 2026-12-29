@@ -5,10 +5,10 @@
  * waits for the host's meta to learn the plugin, then renders the read-only
  * spectator view. No name needed, you're just watching.
  */
-import { createClaspRelay } from '@doot-games/engine'
-import { provideDootRoom, useDootRoom } from '@doot-games/engine/vue'
-import { GameAudience, getPlugin } from '@doot-games/games'
-import { DootLogo, PhoneShell } from '@doot-games/ui'
+import { createClaspRelay } from '@crowdplay/engine'
+import { provideDootRoom, useDootRoom } from '@crowdplay/engine/vue'
+import { GameAudience, getPlugin } from '@crowdplay/games'
+import { DootLogo, PhoneShell } from '@crowdplay/ui'
 import type { Component } from 'vue'
 import { computed, onScopeDispose, ref, watch } from 'vue'
 

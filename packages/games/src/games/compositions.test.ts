@@ -1,4 +1,4 @@
-import type { GameComposition, GamePlugin } from '@doot-games/sdk'
+import type { GameComposition, GamePlugin } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { getBlock } from '../runtime/derive'
 import { backronym } from './backronym'

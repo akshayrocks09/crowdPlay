@@ -5,7 +5,7 @@
  * anonymized vote (the answer-withholding invariant, enforced here too).
  */
 import { computed } from 'vue'
-import type { RoundState } from '@doot-games/engine'
+import type { RoundState } from '@crowdplay/engine'
 import type { QuipContent, QuipInput } from './block'
 
 const props = defineProps<{

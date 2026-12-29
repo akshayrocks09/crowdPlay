@@ -20,7 +20,7 @@ import type { z } from 'zod'
 import type { GameManifest } from './manifest'
 import type { GameComponents, ScorePlayer } from './plugin'
 import type { Distribution, LeaderboardEntry, StatItem } from './results'
-import type { ThemeTokens } from '@doot-games/themes'
+import type { ThemeTokens } from '@crowdplay/themes'
 
 /** What a block's `aggregate` receives: every round of its kind, plus inputs. */
 export interface BlockResultsContext<Content = unknown, Input = unknown> {

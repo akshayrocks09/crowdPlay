@@ -325,7 +325,7 @@ renderer (extended only to read `runtimeContent`/`roundReveal` and render
      assembles the verse for the judge round.
    - **Animated robot performance**: the `vote` round carries an opt-in **`perform`**
      flag; when set, `VoteHost` shows a **"Perform the bars"** control and an
-     animated **`RobotRapper`** (new `@doot-games/ui` component - CSS robot that
+     animated **`RobotRapper`** (new `@crowdplay/ui` component - CSS robot that
      bobs to a beat with a running equalizer "mouth") that raps each verse aloud
      via `speechSynthesis` (client-only, SSR-guarded, a clean no-op where TTS is
      missing). The vote flow never depends on it.
@@ -344,7 +344,7 @@ renderer (extended only to read `runtimeContent`/`roundReveal` and render
 8. ⏳ **The Big Reveal** (live feed channel) - the stretch capstone.
 
 Verify each increment with `pnpm test && pnpm -r typecheck && pnpm --filter
-@doot-games/web build`; keep `main` deployable; two-phone playtest the flagships.
+@crowdplay/web build`; keep `main` deployable; two-phone playtest the flagships.
 
 ---
 
@@ -416,7 +416,7 @@ next, in rough priority):
 ## 7. UI (explore + footer, from doot-mockup.html)
 
 The catalog UI was rebuilt to the mockup: a reusable theme-aware **`GameCover`**
-(`@doot-games/ui`) renders a gradient cover (two theme accent colors), a white
+(`@crowdplay/ui`) renders a gradient cover (two theme accent colors), a white
 line **motif per game type** (guess=?, rate/votebox=star, draw=squiggle, poll=bars,
 rank=bars, quip-clash=burst, custom/other=grid), a big faded initial, and an
 optional "N live" badge. A site-wide **`SiteFooter`** (Play / Create / About columns
@@ -494,14 +494,14 @@ Tone.js beat. Ship (a)+(b) first (a real 1v1 tourney), then layer crowd energy.
   decides). Crowd energy also drives the 3D crowd + lights.
 - ✅ **(e) generated beat - SHIPPED, and upgraded past Tone.js.** Adapting the
   animated mockup (`robot-rap-battle.html`), the beat is now a richer **procedural
-  Web Audio engine** (`@doot-games/ui` `createArenaAudio`): a boom-bap
+  Web Audio engine** (`@crowdplay/ui` `createArenaAudio`): a boom-bap
   kick/snare/hat/bass/stab loop over a filtered pad, an **AnalyserNode** whose
   bass/mid/overall levels drive the 3D stage (bob, lights, EQ wall, crowd hype),
   music **ducking** under the rap, and SFX (airhorn / crowd cheer / countdown
   beeps). Raw Web Audio, no dependency, lazy + SSR-guarded + mute-aware. (Tone.js
   was dropped: the analyser-driven engine is lighter and does more.)
 - ✅ **The full animated performance (from the mockup) - SHIPPED.** A reusable
-  **`RapBattleStage`** (`@doot-games/ui`, lazy Three.js, client-only, SSR-guarded
+  **`RapBattleStage`** (`@crowdplay/ui`, lazy Three.js, client-only, SSR-guarded
   like `DrawCanvas`; ~0.5MB client async chunk, **absent from the SSR bundle**)
   renders a neon 3D arena (two robots with per-side accent colors, crowd, EQ wall,
   lighting rig + volumetric beams, spotlights, camera focus presets) reacting to the
@@ -534,7 +534,7 @@ v1 (shipped): a first-party flagship built on a new **`buzzer` block** - multipl
 choice with one withheld answer, a per-question **point value** that escalates
 across the round, and **speed**: each phone reports its own time-to-answer (Kahoot
 style, clock-skew-immune), so the fastest correct answerer "buzzes in" - their
-phone **dings** (`@doot-games/ui playDing`, Web Audio, SSR-guarded) and the stage
+phone **dings** (`@crowdplay/ui playDing`, Web Audio, SSR-guarded) and the stage
 spotlights them. Scoring = value + up to +50% speed + a +25% buzz bonus for first.
 The **`BuzzerHost`** big screen is the stage: a glowing value tag, lettered answer
 panels, a live "N locked in" count (never the distribution - that would tip the

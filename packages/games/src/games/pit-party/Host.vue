@@ -7,8 +7,8 @@
  * up to four human drivers, with CPUs filling the grid. Remote folks watch via the
  * WebRTC spectator stream. Keeps the KERF "night pit-lane" look.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { QrCode } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { QrCode } from '@crowdplay/ui'
 import { computed, onBeforeUnmount, onMounted, reactive, ref } from 'vue'
 import { CART_IDS, getCart } from './carts'
 import { CHARACTER_IDS, getCharacter } from './characters'

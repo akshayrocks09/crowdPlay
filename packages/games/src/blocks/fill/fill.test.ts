@@ -1,4 +1,4 @@
-import type { GameComposition } from '@doot-games/sdk'
+import type { GameComposition } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { madLibs } from '../../games/mad-libs'
 import { buildDeriveContent } from '../../runtime/derive'

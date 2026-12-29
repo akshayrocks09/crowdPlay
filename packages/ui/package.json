@@ -1,5 +1,5 @@
 {
-  "name": "@doot-games/ui",
+  "name": "@crowdplay/ui",
   "version": "0.0.0",
   "description": "CrowdPlay's shared, theme-aware Vue component library and design-system styles.",
   "license": "MIT",
@@ -17,8 +17,8 @@
     "typecheck": "vue-tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "@doot-games/engine": "workspace:*",
-    "@doot-games/themes": "workspace:*",
+    "@crowdplay/engine": "workspace:*",
+    "@crowdplay/themes": "workspace:*",
     "pixi.js": "8.14.3",
     "qrcode": "^1.5.4",
     "three": "0.184.0"

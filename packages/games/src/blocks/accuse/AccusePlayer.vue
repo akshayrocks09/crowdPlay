@@ -5,7 +5,7 @@
  * (you can't accuse yourself). The accused player's name is captured on the vote so
  * they stay named even if they leave.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
+import { injectDootRoom } from '@crowdplay/engine/vue'
 import { computed } from 'vue'
 import type { AccuseContent, AccuseInput } from './block'
 

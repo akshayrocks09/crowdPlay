@@ -5,7 +5,7 @@
  * component graph that `registry.ts` brings in. A test asserts it stays in sync
  * with the real registry (`catalog.test.ts`).
  */
-import type { DeckKind } from '@doot-games/sdk'
+import type { DeckKind } from '@crowdplay/sdk'
 
 export interface GameCatalogEntry {
   id: string

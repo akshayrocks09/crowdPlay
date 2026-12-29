@@ -23,7 +23,7 @@
 import { mkdirSync, readFileSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { chromium, devices } from 'playwright'
-import { createClaspRelay, createRoom } from '@doot-games/engine'
+import { createClaspRelay, createRoom } from '@crowdplay/engine'
 
 const _log = console.log.bind(console)
 console.log = (...a) => {

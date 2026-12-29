@@ -6,7 +6,7 @@
  * and revealed only at reveal. Matching uses the shared P1 tolerant matcher.
  * Points-style scoring, so it works with teams + the running standings.
  */
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import {
   type BlockResultsContext,
   type ResultsFragment,
@@ -14,7 +14,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import SurveyHost from './SurveyHost.vue'
 import SurveyPlayer from './SurveyPlayer.vue'
 import SurveyReveal from './SurveyReveal.vue'

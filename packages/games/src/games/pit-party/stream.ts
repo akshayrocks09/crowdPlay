@@ -25,7 +25,7 @@
  * from a user gesture via the viewer's `setMuted`.
  */
 
-import type { RelayValue } from '@doot-games/engine'
+import type { RelayValue } from '@crowdplay/engine'
 
 // Google's public STUN servers (the CLASP-recommended default). STUN tells each
 // peer its public IP, which is enough for most home/office NATs; the full set gives

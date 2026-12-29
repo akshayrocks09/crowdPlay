@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { RatingStrip } from '@doot-games/ui'
+import { RatingStrip } from '@crowdplay/ui'
 import { computed } from 'vue'
 import { type RateContent, type RateInput, stepsForScale } from './block'
 

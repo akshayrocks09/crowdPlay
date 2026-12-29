@@ -4,7 +4,7 @@
  * writes the line that rhymes back. One row per couplet; a rhyme hint nudges
  * (but never enforces) the rhyme.
  */
-import { Icon } from '@doot-games/ui'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { BarsContent, BarsInput } from './block'
 

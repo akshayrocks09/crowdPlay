@@ -11,9 +11,9 @@
  * placements), so the normal aggregate scores it; `/x/tiershow` only syncs which item is
  * open. The board is per-ITEM, so the host is the same size for 8 players or 100.
  */
-import type { RelayValue, RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { Avatar, ConfettiBurst, DButton, Icon } from '@doot-games/ui'
+import type { RelayValue, RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { Avatar, ConfettiBurst, DButton, Icon } from '@crowdplay/ui'
 import { type Ref, computed, inject, onMounted, onUnmounted, ref, watch } from 'vue'
 import type { TierInput, TierContent } from './block'
 import { type ItemConsensus, DEFAULT_TIERS, consensusBoard, runningLeaderboard, textOn } from './logic'

@@ -4,7 +4,7 @@
  * over the relay's `/x/` channels. The game overrides `components`, so this view
  * is only ever the editor preview. No input, no scoring, no answer withholding.
  */
-import { type ResultsFragment, defineBlock, z } from '@doot-games/sdk'
+import { type ResultsFragment, defineBlock, z } from '@crowdplay/sdk'
 import { type PropType, defineComponent, h } from 'vue'
 
 export const raceContentSchema = z.object({

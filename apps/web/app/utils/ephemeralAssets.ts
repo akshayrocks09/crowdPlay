@@ -9,7 +9,7 @@
  * (browser CORS, public-read ACL, presigned POST) and needs no bucket config.
  * Client-only (all callers are `.client.vue`).
  */
-import type { AssetTransport } from '@doot-games/engine'
+import type { AssetTransport } from '@crowdplay/engine'
 
 export function createEphemeralAssets(roomCode: string): AssetTransport {
   const base = `/api/rooms/${encodeURIComponent(roomCode)}/blobs`

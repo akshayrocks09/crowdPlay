@@ -33,7 +33,7 @@ import {
   type ScorePlayer,
   defineBlock,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import { chainOrder, chainPrevSource, chainRingFromSources, chainSourceFor, chainThreads } from '../../runtime/chain'
 import ChainlineHost from './ChainlineHost.vue'
 import ChainlinePlayer from './ChainlinePlayer.vue'

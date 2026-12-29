@@ -6,9 +6,9 @@
  * and a dramatic reveal: the correct panel lights up, the rest dim, and a
  * spotlight crowns the first buzz-in. Answer + counts arrive only at reveal.
  */
-import type { RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { Icon } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { BuzzerContent, BuzzerInput, BuzzerRevealSummary } from './block'
 

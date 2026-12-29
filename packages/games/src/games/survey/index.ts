@@ -8,8 +8,8 @@
  * column listing the board ("Pepperoni:35 | Cheese:25 | ...", points optional). The
  * board is withheld from non-owners (the survey block's redaction).
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { surveyBlock } from '../../blocks/survey/block'
 import { parseBoard } from '../../blocks/survey/logic'
 import { surveyFromRow } from '../../runtime/decks'

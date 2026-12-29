@@ -4,7 +4,7 @@
  * the Pixi DrawCanvas. The generic renderer owns the "Lock it in" button and
  * gates it on `isComplete` (at least one stroke).
  */
-import { DrawCanvas, DrawToolbar, type DrawValue } from '@doot-games/ui'
+import { DrawCanvas, DrawToolbar, type DrawValue } from '@crowdplay/ui'
 import { ref } from 'vue'
 import type { DrawContent } from './block'
 

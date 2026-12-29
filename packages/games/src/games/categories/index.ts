@@ -8,8 +8,8 @@
  * Deck-feedable: attach a prompt deck of categories (one per row) and the host
  * plays your list instead of the built-in pool.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { categoriesBlock } from '../../blocks/categories/block'
 import { promptFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

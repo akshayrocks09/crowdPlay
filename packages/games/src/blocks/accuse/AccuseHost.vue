@@ -5,8 +5,8 @@
  * never who is winning, so the vote isn't swayed. At reveal it unmasks the faker
  * and the secret word and shows the accusation tally.
  */
-import type { RoundState } from '@doot-games/engine'
-import { Icon } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { AccuseAnswer, AccuseContent, AccuseInput } from './block'
 

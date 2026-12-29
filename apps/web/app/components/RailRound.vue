@@ -6,7 +6,7 @@
  * drag events. Rendered both loose and inside a section box, so it lives on its own
  * to keep the editor from growing.
  */
-import { GameTypeIcon } from '@doot-games/ui'
+import { GameTypeIcon } from '@crowdplay/ui'
 
 defineProps<{
   block: string

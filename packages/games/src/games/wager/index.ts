@@ -8,8 +8,8 @@
  * Deck-feedable: attach a quiz deck (question + options + the correct answer) and
  * the host plays your questions. The correct option is withheld from non-owners.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { wagerBlock } from '../../blocks/wager/block'
 import { choiceFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

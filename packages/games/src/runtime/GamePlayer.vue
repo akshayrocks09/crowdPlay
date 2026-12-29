@@ -4,10 +4,10 @@
  * states are shared; the open-round input delegates to the current block's
  * PlayerInput. No game writes this.
  */
-import type { ControlAction } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GameComposition, GamePlugin, StandardResults } from '@doot-games/sdk'
-import { CountdownRing, Icon, MediaFrame, StandingsPeek, teamColor } from '@doot-games/ui'
+import type { ControlAction } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GameComposition, GamePlugin, StandardResults } from '@crowdplay/sdk'
+import { CountdownRing, Icon, MediaFrame, StandingsPeek, teamColor } from '@crowdplay/ui'
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import GameResults from './GameResults.vue'
 import ReportButton from './ReportButton.vue'

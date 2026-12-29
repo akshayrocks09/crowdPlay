@@ -1,4 +1,4 @@
-# @doot-games/web
+# @crowdplay/web
 
 The Nuxt 4 shell: discovery, the editor, host/play, auth, persistence, uploads.
 

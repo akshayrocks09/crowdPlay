@@ -10,9 +10,9 @@
  * The phone shows the browsable overview and follows the shared big screen. Reads the
  * doodle block's `recap` (StandardResults.recap); no relay traffic, all local UI.
  */
-import { DrawThumb } from '@doot-games/ui'
+import { DrawThumb } from '@crowdplay/ui'
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
-import type { StandardResults } from '@doot-games/sdk'
+import type { StandardResults } from '@crowdplay/sdk'
 import type { DoodleRecap, DoodleStepView } from '../../blocks/doodle/block'
 import { type DoodleSlide, flattenSlides, livingThreads, slideHoldMs, stepVerb } from './show'
 

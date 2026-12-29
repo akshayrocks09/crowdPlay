@@ -8,7 +8,7 @@
  * leading articles dropped) so "the beach" and "Beach" land together. Pure and
  * testable; the reveal shows the emergent clusters, biggest first ("the hive said…").
  */
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import {
   type BlockResultsContext,
   type ResultsFragment,
@@ -16,7 +16,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import { BASE_POINTS } from '../scoring'
 import { compactKey, normalizeAnswer } from '../text-match'
 import HivemindHost from './HivemindHost.vue'

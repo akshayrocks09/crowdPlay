@@ -6,7 +6,7 @@
  * so these views are never mounted in a real game; they are a minimal editor
  * preview. Nothing is withheld (no answer key), so there is no redaction.
  */
-import { type ResultsFragment, defineBlock, z } from '@doot-games/sdk'
+import { type ResultsFragment, defineBlock, z } from '@crowdplay/sdk'
 import { type PropType, defineComponent, h } from 'vue'
 
 export const arcadeContentSchema = z.object({

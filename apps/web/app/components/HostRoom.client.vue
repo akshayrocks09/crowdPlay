@@ -5,13 +5,13 @@
  * redacted config), provides the room, and renders the game's Host view, the
  * generic block renderer, or the plugin's own override.
  */
-import { createClaspRelay } from '@doot-games/engine'
-import { provideDootRoom, useDootRoom } from '@doot-games/engine/vue'
-import { GameHost, getPlugin, inlineDecks, poolRowsFor } from '@doot-games/games'
-import { DootLogo, Stage } from '@doot-games/ui'
+import { createClaspRelay } from '@crowdplay/engine'
+import { provideDootRoom, useDootRoom } from '@crowdplay/engine/vue'
+import { GameHost, getPlugin, inlineDecks, poolRowsFor } from '@crowdplay/games'
+import { DootLogo, Stage } from '@crowdplay/ui'
 import { computed, onScopeDispose, provide, reactive, watch } from 'vue'
 
-import type { GameComposition } from '@doot-games/sdk'
+import type { GameComposition } from '@crowdplay/sdk'
 
 const props = defineProps<{
   pluginId: string

@@ -5,7 +5,7 @@
  * tension). At reveal it stacks the emergent clusters, biggest first, so the room
  * sees how the hive mind converged.
  */
-import type { RoundState } from '@doot-games/engine'
+import type { RoundState } from '@crowdplay/engine'
 import { computed } from 'vue'
 import { type HivemindContent, type HivemindInput, clusterAnswers } from './block'
 

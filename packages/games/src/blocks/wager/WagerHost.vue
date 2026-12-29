@@ -1,8 +1,8 @@
 <script setup lang="ts">
 /** Big-screen Wager view: a locked-in count while players bet, then the correct
  *  answer (and a quick tally of how the room bet) at reveal. */
-import type { RoundState } from '@doot-games/engine'
-import { OptionGrid } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { OptionGrid } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { WagerContent, WagerInput } from './block'
 

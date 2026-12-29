@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { drawBlock, fillBlock, getBlock, getPlugin, guessBlock, quipBlock, voteBlock } from '@doot-games/games'
+import { drawBlock, fillBlock, getBlock, getPlugin, guessBlock, quipBlock, voteBlock } from '@crowdplay/games'
 import { judgeSourceError } from './judge-source'
 
 const collectBlock = getBlock(getPlugin('custom')!, 'collect')!

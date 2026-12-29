@@ -5,7 +5,7 @@
  * lists every answer per category, highlighting the ones that scored (valid +
  * unique), greying duplicates, and marking invalid ones.
  */
-import type { RoundState } from '@doot-games/engine'
+import type { RoundState } from '@crowdplay/engine'
 import { computed } from 'vue'
 import { type CategoriesContent, type CategoriesInput, scoreCategories } from './logic'
 

@@ -2,7 +2,7 @@
 /** The deck library: an official "Decks by CrowdPlay" section (filterable by game), plus your
  *  decks and the community's. A deck is reusable content (a table of rows) that games bind
  *  to or copy in. */
-import { gameCatalog } from '@doot-games/games/catalog'
+import { gameCatalog } from '@crowdplay/games/catalog'
 import { computed, ref } from 'vue'
 
 interface DeckSummary {

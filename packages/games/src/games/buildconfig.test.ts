@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { RoundInstance } from '@doot-games/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { gameCatalog } from '../catalog'
 import { builtinPlugins } from '../registry'
 import { poolRowsFor, poolStarter } from '../runtime/decks'

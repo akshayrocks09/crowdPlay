@@ -22,7 +22,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  IMAGE: ghcr.io/akshayrocks09/doot-games
+  IMAGE: ghcr.io/akshayrocks09/crowdplay
 
 jobs:
   check:
@@ -89,7 +89,7 @@ jobs:
           envs: GHCR_TOKEN,GHCR_USER,DEPLOY_SHA
           script: |
             set -e
-            IMAGE=ghcr.io/akshayrocks09/doot-games
+            IMAGE=ghcr.io/akshayrocks09/crowdplay
             mkdir -p /opt/doot/data /opt/doot/rollback
             cd /opt/doot
             SHORT=$(echo "$DEPLOY_SHA" | cut -c1-12)

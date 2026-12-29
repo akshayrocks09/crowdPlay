@@ -5,9 +5,9 @@
  * then at reveal plots every guess against the now-revealed target (from the published
  * reveal summary, so the screen and phones agree).
  */
-import type { RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { SpectrumDial } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { SpectrumDial } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { WavelengthContent, WavelengthRevealSummary } from './block'
 

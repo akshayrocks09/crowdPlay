@@ -10,7 +10,7 @@
  * No answer is withheld: the consensus emerges from the inputs themselves (like rank
  * and hivemind), so there is nothing to redact.
  */
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import {
   type BlockResultsContext,
   type Distribution,
@@ -19,7 +19,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import TierEditor from './TierEditor.vue'
 import TierHost from './TierHost.vue'
 import TierPlayer from './TierPlayer.vue'

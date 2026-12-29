@@ -10,8 +10,8 @@
  * NOTE: this is the crowd-consensus dial, not the clue-giver "Wavelength" (which
  * needs per-player views inside a derived round, an engine gap left for later).
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { spectrumBlock } from '../../blocks/spectrum/block'
 import { spectrumFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

@@ -3,7 +3,7 @@
  * Phone reveal: which drawing won (shown on your screen, not just the big one),
  * and whether you voted for it. A tie shows every winner.
  */
-import { DrawThumb } from '@doot-games/ui'
+import { DrawThumb } from '@crowdplay/ui'
 import { computed } from 'vue'
 import { winnersOf } from '../scoring'
 import type { DrawVoteContent, DrawVoteInput, DrawVoteRevealSummary } from './block'

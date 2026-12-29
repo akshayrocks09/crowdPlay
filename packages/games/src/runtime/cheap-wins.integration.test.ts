@@ -16,8 +16,8 @@ import {
   type Unsubscribe,
   RoomRuntime,
   addr,
-} from '@doot-games/engine'
-import type { GameComposition, GamePlugin, ScorePlayer } from '@doot-games/sdk'
+} from '@crowdplay/engine'
+import type { GameComposition, GamePlugin, ScorePlayer } from '@crowdplay/sdk'
 import { afterEach, describe, expect, it } from 'vitest'
 import { ballpark } from '../games/ballpark'
 import { hivemind } from '../games/hivemind'

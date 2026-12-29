@@ -1,4 +1,4 @@
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import { describe, expect, it } from 'vitest'
 import {
   type AutoAdvanceState,

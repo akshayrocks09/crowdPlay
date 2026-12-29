@@ -15,7 +15,7 @@ import type {
   StandardResults,
   StatItem,
   TeamScore,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import { type ShareInput, pickShare } from './shares'
 import { REDACTION_RULES } from '../catalog'
 

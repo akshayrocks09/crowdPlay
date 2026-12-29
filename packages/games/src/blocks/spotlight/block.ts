@@ -17,7 +17,7 @@
  * overrides `components`); they exist only so the schema editor's preview pane shows
  * a meaningful card describing the game instead of an empty box.
  */
-import { type ResultsFragment, defineBlock, z } from '@doot-games/sdk'
+import { type ResultsFragment, defineBlock, z } from '@crowdplay/sdk'
 import { type PropType, defineComponent, h } from 'vue'
 
 export const spotlightContentSchema = z.object({

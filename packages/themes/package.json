@@ -1,5 +1,5 @@
 {
-  "name": "@doot-games/themes",
+  "name": "@crowdplay/themes",
   "version": "0.0.0",
   "description": "CrowdPlay theme token packs and the theme registry. The central design system.",
   "license": "MIT",

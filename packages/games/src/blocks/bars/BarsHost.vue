@@ -3,7 +3,7 @@
  * Big-screen view while players write their bars: a COUNT only, never the lines
  * (the verses are the surprise, performed by the robots in the vote round).
  */
-import type { RoundState } from '@doot-games/engine'
+import type { RoundState } from '@crowdplay/engine'
 import { computed } from 'vue'
 import type { BarsContent, BarsInput } from './block'
 

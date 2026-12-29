@@ -8,7 +8,7 @@
  * browser) so it carries no dependency on the Nuxt shell. The reason keys mirror
  * the server's REPORT_REASONS (apps/web/server/utils/db.ts); keep them in sync.
  */
-import { Icon } from '@doot-games/ui'
+import { Icon } from '@crowdplay/ui'
 import { ref } from 'vue'
 
 const props = defineProps<{

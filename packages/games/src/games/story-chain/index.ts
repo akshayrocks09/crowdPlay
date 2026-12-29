@@ -10,8 +10,8 @@
  * frozen ring) and the immediately-previous round (the line to build on) via
  * `RoundInstance.from`. Unscored; the only custom piece is the Results "unspool".
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { chainlineBlock } from '../../blocks/chainline/block'
 import { seededShuffle } from '../../runtime/derive'
 import StoryChainResults from './StoryChainResults.vue'

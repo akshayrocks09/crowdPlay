@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { DootLogo } from '@doot-games/ui'
+import { DootLogo } from '@crowdplay/ui'
 </script>
 
 <template>

@@ -1,5 +1,5 @@
-import { getPlugin } from '@doot-games/games'
-import type { GameComposition } from '@doot-games/sdk'
+import { getPlugin } from '@crowdplay/games'
+import type { GameComposition } from '@crowdplay/sdk'
 import { describe, expect, it, vi } from 'vitest'
 import { ref } from 'vue'
 import { configFingerprint, useHostedGame } from './useHostedGame'

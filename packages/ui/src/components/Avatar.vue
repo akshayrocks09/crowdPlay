@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** A round avatar showing initials, colored deterministically from an id. */
-import { avatarColor, initials } from '@doot-games/engine'
+import { avatarColor, initials } from '@crowdplay/engine'
 import { computed } from 'vue'
 
 const props = withDefaults(defineProps<{ name: string; id?: string; size?: number }>(), {

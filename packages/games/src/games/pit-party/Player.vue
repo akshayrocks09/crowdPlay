@@ -11,8 +11,8 @@
  * the same {steer, gas, brake, drift}. Optionally watch the big-screen stream behind
  * the controls.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { PadButton, SteeringWheel, Thumbstick } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { PadButton, SteeringWheel, Thumbstick } from '@crowdplay/ui'
 import { computed, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import { CARTS } from './carts'
 import { CHARACTERS } from './characters'
@@ -409,7 +409,7 @@ watch(charId, () => {
   --font-ui: 'Chakra Petch', system-ui, sans-serif;
   --font-mono: 'IBM Plex Mono', monospace;
   --shadow: 4px 4px 0 var(--ink);
-  /* Drive the @doot-games/ui controller kit (Thumbstick / PadButton / SteeringWheel)
+  /* Drive the @crowdplay/ui controller kit (Thumbstick / PadButton / SteeringWheel)
      in the KERF pit-lane palette so the controls match this game's chrome. */
   --surface: #1f1c27;
   --surface-2: #14121a;

@@ -5,9 +5,9 @@
  * the line, the true answer is the flag, and the closest guess is crowned. The
  * answer flag slides in via CSS for the needle moment.
  */
-import type { RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { Icon } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { BallparkContent, BallparkInput, BallparkRevealSummary } from './block'
 

@@ -8,7 +8,7 @@
  * withheld answer key (`answer.safety`), and the block's aggregate scores those at
  * half so a safety answer never out-earns a real one. See docs/flagship-games.md §6.
  */
-import type { ScorePlayer } from '@doot-games/sdk'
+import type { ScorePlayer } from '@crowdplay/sdk'
 
 /** A stable index in [0, n) from a player id, so a player's safety answer is
  *  deterministic (reconnect-safe) and varied across players, without Math.random. */

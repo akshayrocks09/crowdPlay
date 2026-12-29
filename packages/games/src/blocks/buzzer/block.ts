@@ -9,7 +9,7 @@
  * first-correct player. Wrong/no answer earns nothing. Answers and the correct
  * index never reach the relay until reveal (see redactContent/answerOf).
  */
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import {
   type BlockResultsContext,
   type ResultsFragment,
@@ -17,7 +17,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import BuzzerHost from './BuzzerHost.vue'
 import BuzzerPlayer from './BuzzerPlayer.vue'
 import BuzzerReveal from './BuzzerReveal.vue'

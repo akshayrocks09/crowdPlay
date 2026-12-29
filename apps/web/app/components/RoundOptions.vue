@@ -6,7 +6,7 @@
  * rounds). Purely presentational, the editor owns the group CRUD and applies the
  * emitted intents, so this component never mutates the composition directly.
  */
-import type { GroupDef, RoundInstance } from '@doot-games/sdk'
+import type { GroupDef, RoundInstance } from '@crowdplay/sdk'
 import { computed } from 'vue'
 
 const props = defineProps<{

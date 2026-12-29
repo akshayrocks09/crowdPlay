@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { OptionGrid } from '@doot-games/ui'
+import { OptionGrid } from '@crowdplay/ui'
 import type { GuessContent, GuessInput } from './block'
 
 defineProps<{ content: GuessContent; modelValue: GuessInput; disabled?: boolean }>()

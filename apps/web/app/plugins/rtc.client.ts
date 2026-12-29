@@ -5,7 +5,7 @@
  * (pub/sub), so TURN is a SEPARATE server (e.g. coturn) you provision and point at
  * here via NUXT_PUBLIC_TURN_URL / _TURN_USERNAME / _TURN_CREDENTIAL. See docs/deploy.md.
  */
-import { setRtcConfig } from '@doot-games/games'
+import { setRtcConfig } from '@crowdplay/games'
 
 export default defineNuxtPlugin(() => {
   const cfg = useRuntimeConfig().public

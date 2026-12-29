@@ -10,7 +10,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import RankHost from './RankHost.vue'
 import RankPlayer from './RankPlayer.vue'
 import RankReveal from './RankReveal.vue'

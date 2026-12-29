@@ -90,14 +90,14 @@ npx serve .
 # then open the printed URL, e.g. http://localhost:3000/votebox%20(1).html
 ```
 
-Click **Host a game** on one screen, then **Join with a room code** on your phone (same Wi-Fi or any network). This prototype is what the `@doot-games/engine` and the VoteBox plugin generalize.
+Click **Host a game** on one screen, then **Join with a room code** on your phone (same Wi-Fi or any network). This prototype is what the `@crowdplay/engine` and the VoteBox plugin generalize.
 
 ## Quickstart (full app)
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/akshayrocks09/doot-games.git
-cd doot-games
+git clone https://github.com/akshayrocks09/crowdplay.git
+cd crowdplay
 pnpm install
 
 # 2. Run the dev server (talks to the public CLASP relay; no DB needed to host/play)
@@ -163,14 +163,14 @@ New here? Read [`ARCHITECTURE.md`](./ARCHITECTURE.md) first, the whole system on
 (every part, where it lives, how it connects, the relay protocol, and a file-location index).
 
 ```
-doot-games/
+crowdplay/
   apps/web/                  # Nuxt shell: discovery, lobby, host, player, editor, API
   packages/
-    engine/                  # @doot-games/engine, CLASP wrapper, room runtime, composables
-    sdk/                     # @doot-games/sdk   , block + composition contract, schemas, round primitives
-    ui/                      # @doot-games/ui    , shared theme-aware Vue components
-    themes/                  # @doot-games/themes, token packs + registry
-    games/                   # @doot-games/games , the round blocks + the games as compositions (Quip Clash, Quiz or Die, Wavelength, the chain games, …)
+    engine/                  # @crowdplay/engine, CLASP wrapper, room runtime, composables
+    sdk/                     # @crowdplay/sdk   , block + composition contract, schemas, round primitives
+    ui/                      # @crowdplay/ui    , shared theme-aware Vue components
+    themes/                  # @crowdplay/themes, token packs + registry
+    games/                   # @crowdplay/games , the round blocks + the games as compositions (Quip Clash, Quiz or Die, Wavelength, the chain games, …)
   docker/                    # Dockerfile + compose (local & prod) + Caddyfile
   docs/                      # architecture · authoring-a-game · clasp-primer · deploy
   Doot-PRD.md                # the build spec (source of truth)
@@ -219,23 +219,3 @@ All configuration is environment-driven; the same image runs anywhere. Copy `.en
 - **Phase 1.7 (shipped):** a large content + structure expansion, ~20 more flagships (Type the Answer, Categories, Survey, Spectrum, Wager, the writing/drawing telephones Story Chain & Doodle Chain, the clue-giver Wavelength, …), the per-player **chain** engine foundation, **Teams**, a watch-along **audience** tier with opt-in crowd voting, **Sessions** + saved **playlists**, content decks, and audio/photo rounds.
 - **Phase 2:** external plugins (sandboxed iframe + bridge + publishing), Quick Draw real-time stroke streaming, richer results, OAuth.
 - **Phase 3:** managed Postgres + multiple instances, optional self-hosted relay, accessibility & phone polish.
-
-See [PRD §23](./Doot-PRD.md) for detail.
-
-## Contributing
-
-Contributions are very welcome, especially new game-type plugins, theme packs, accessibility improvements, and docs.
-
-1. **Read [`Doot-PRD.md`](./Doot-PRD.md) and [`CLAUDE.md`](./CLAUDE.md).** They are the source of truth for architecture and conventions.
-2. **Fork and branch.** Branch off `main`; keep changes focused.
-3. **Match the conventions:** TypeScript strict, validate external input with Zod, keep dependencies small, document as you build (each package has a README), and respect the dependency direction.
-4. **Test the logic that matters**, engine state machine and scoring functions with Vitest.
-5. **Honor the accessibility baseline** (PRD §2.5): color + shape, `prefers-reduced-motion`, high contrast, untimed options, semantic HTML/ARIA.
-6. **Commit messages are plain** and contain **no AI attribution** (no "generated with" lines, no co-author trailers, no tool credits).
-7. **Open a PR** describing the change and how you verified it.
-
-New game? Compose blocks (see [authoring a game](#authoring-a-game-blocks--compositions)) in `packages/games`. New round kind? Write one block.
-
-## Acknowledgements
-
-Built on the [CLASP](https://github.com/lumencanvas/clasp) real-time relay. Canvas rendering via [Pixi.js](https://pixijs.com), mounted directly through a thin client-only composable. Inspired by the party-game lineage, Jackbox, Kahoot, Gartic Phone, and the open-source clones that proved the demand.

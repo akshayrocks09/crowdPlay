@@ -1,4 +1,4 @@
-import type { ImageUploader } from '@doot-games/ui'
+import type { ImageUploader } from '@crowdplay/ui'
 
 /**
  * An {@link ImageUploader}: presign a PUT, then upload the file straight to

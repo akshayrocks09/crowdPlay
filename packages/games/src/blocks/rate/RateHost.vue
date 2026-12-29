@@ -9,8 +9,8 @@
  * the room's votes spread across the scale underneath; several categories keep one
  * bar each.
  */
-import type { RelayValue, RoundState } from '@doot-games/engine'
-import { VoteBars } from '@doot-games/ui'
+import type { RelayValue, RoundState } from '@crowdplay/engine'
+import { VoteBars } from '@crowdplay/ui'
 import { computed } from 'vue'
 import { type RateContent, type RateInput, formatScore, scaleMax, scaleMin, stepsForScale } from './block'
 

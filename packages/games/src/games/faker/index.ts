@@ -12,8 +12,8 @@
  * is drawn from a large pool each play (`buildConfig`, seeded by the room) so no two
  * rooms get the same words.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { accuseBlock } from '../../blocks/accuse/block'
 import { fakerBlock } from '../../blocks/faker/block'
 import { secretFromRow } from '../../runtime/decks'

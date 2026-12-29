@@ -15,7 +15,7 @@ import {
   nesLayout,
   psxLayout,
   snesLayout,
-} from '@doot-games/ui'
+} from '@crowdplay/ui'
 
 const dpad: LayoutCluster = {
   kind: 'dpad',

@@ -63,17 +63,17 @@ Two more load-bearing rules:
 
 ## 2. Monorepo layout
 
-pnpm workspaces. Published npm scope is **`@doot-games`**.
+pnpm workspaces. Published npm scope is **`@crowdplay`**.
 
 | Path | Package | Role |
 | --- | --- | --- |
-| `packages/engine` | `@doot-games/engine` | CLASP relay wrapper, room runtime + state machine, the `useDootRoom` Vue composable. Framework core; **imports no game.** |
-| `packages/sdk` | `@doot-games/sdk` | The authoring contract: blocks + compositions (`defineBlock`/`defineGame`), Zod schemas, content-pool + deck types. |
-| `packages/themes` | `@doot-games/themes` | 5 theme token packs + CSS generation (the design system). |
-| `packages/ui` | `@doot-games/ui` | Theme-aware Vue components (buttons, QR, draw canvas, 3D stages, speech, confetti) + the stylesheet. |
-| `packages/games` | `@doot-games/games` | The 20 blocks, the 23 first-party game types, the generic renderer, the catalog/registry, the deck runtime, markdown import. |
-| `packages/plugin-bridge` | `@doot-games/plugin-bridge` | Typed postMessage RPC for sandboxed external plugins. Foundation built; external hosting is future work (PRD section 9). |
-| `apps/web` | `@doot-games/web` | The Nuxt 4 shell: discovery, editor, host, player, decks, auth, API routes, MCP server. |
+| `packages/engine` | `@crowdplay/engine` | CLASP relay wrapper, room runtime + state machine, the `useDootRoom` Vue composable. Framework core; **imports no game.** |
+| `packages/sdk` | `@crowdplay/sdk` | The authoring contract: blocks + compositions (`defineBlock`/`defineGame`), Zod schemas, content-pool + deck types. |
+| `packages/themes` | `@crowdplay/themes` | 5 theme token packs + CSS generation (the design system). |
+| `packages/ui` | `@crowdplay/ui` | Theme-aware Vue components (buttons, QR, draw canvas, 3D stages, speech, confetti) + the stylesheet. |
+| `packages/games` | `@crowdplay/games` | The 20 blocks, the 23 first-party game types, the generic renderer, the catalog/registry, the deck runtime, markdown import. |
+| `packages/plugin-bridge` | `@crowdplay/plugin-bridge` | Typed postMessage RPC for sandboxed external plugins. Foundation built; external hosting is future work (PRD section 9). |
+| `apps/web` | `@crowdplay/web` | The Nuxt 4 shell: discovery, editor, host, player, decks, auth, API routes, MCP server. |
 
 **Dependency direction is one-way (no cycles):**
 
@@ -410,7 +410,7 @@ interconnect, so it is worth tracing in full.
    ever sees plain rounds.
 5. **Play** proceeds exactly as a hand-authored game. The relay never knows decks exist.
 
-"Decks by CrowdPlay" (`scripts/decks-by-doot.data.mjs` + the idempotent `scripts/seed-decks.mjs`)
+"Decks by CrowdPlay" (`scripts/decks-by-crowdplay.data.mjs` + the idempotent `scripts/seed-decks.mjs`)
 seeds public, remixable starter decks for every pool game under a stable CrowdPlay account. The
 remix UI (`RemixWithDeck`) starts a creator from a small editable subset of the official pool
 (prompt games) or a compatibility-filtered picker of official + personal decks (typed games).

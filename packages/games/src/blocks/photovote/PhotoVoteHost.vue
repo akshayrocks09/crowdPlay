@@ -4,8 +4,8 @@
  * reveal (peek to show a live tally); at reveal the winner is crowned and each photo
  * is credited to its sharer.
  */
-import type { RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
+import type { RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
 import { computed, ref } from 'vue'
 import { winnersOf } from '../scoring'
 import type { PhotoVoteContent, PhotoVoteInput, PhotoVoteRevealSummary } from './block'

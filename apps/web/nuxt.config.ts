@@ -1,4 +1,4 @@
-import { allThemesCss } from '@doot-games/themes'
+import { allThemesCss } from '@crowdplay/themes'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -27,15 +27,15 @@ export default defineNuxtConfig({
   // Workspace packages ship TypeScript/SFC source; let Nuxt transpile them.
   build: {
     transpile: [
-      '@doot-games/engine',
-      '@doot-games/sdk',
-      '@doot-games/ui',
-      '@doot-games/games',
-      '@doot-games/themes',
+      '@crowdplay/engine',
+      '@crowdplay/sdk',
+      '@crowdplay/ui',
+      '@crowdplay/games',
+      '@crowdplay/themes',
     ],
   },
 
-  css: ['@doot-games/themes/base.css', '@doot-games/ui/styles.css'],
+  css: ['@crowdplay/themes/base.css', '@crowdplay/ui/styles.css'],
 
   app: {
     head: {

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { flagshipGames, gameCatalog } from '@doot-games/games/catalog'
-import { GameCover } from '@doot-games/ui'
+import { flagshipGames, gameCatalog } from '@crowdplay/games/catalog'
+import { GameCover } from '@crowdplay/ui'
 import { computed, ref } from 'vue'
 
 const code = ref('')

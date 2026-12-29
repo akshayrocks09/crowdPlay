@@ -4,7 +4,7 @@
  * Thumbnails are SVG (DrawThumb) so a roomful of drawings renders without a
  * WebGL context per tile.
  */
-import { DrawThumb, type DrawValue } from '@doot-games/ui'
+import { DrawThumb, type DrawValue } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { DrawContent } from './block'
 

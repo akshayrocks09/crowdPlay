@@ -7,7 +7,7 @@
  * MVP scope: cells may not span newlines (a quoted multi-line CSV cell is rare for
  * game content); everything else (quoted commas, escaped quotes) is handled.
  */
-import type { DeckColumn } from '@doot-games/sdk'
+import type { DeckColumn } from '@crowdplay/sdk'
 
 export interface ParsedSheet {
   columns: DeckColumn[]

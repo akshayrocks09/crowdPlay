@@ -1,5 +1,5 @@
 /** Rank, order items and see the room's consensus, composing the rank block. */
-import { type RoundInstance, defineGame } from '@doot-games/sdk'
+import { type RoundInstance, defineGame } from '@crowdplay/sdk'
 import { rankBlock } from '../../blocks/rank/block'
 
 const rounds: RoundInstance[] = [

@@ -11,7 +11,7 @@
  * round to sit on. All the win detection and scoring is the pure, tested logic in
  * `logic.ts`. Nothing is withheld (a card is public), so there is no answer redaction.
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import { bingoBlock } from '../../blocks/bingo/block'
 import { BINGO_PACKS, DEFAULT_SIZE } from './logic'
 import BingoHost from './Host.vue'

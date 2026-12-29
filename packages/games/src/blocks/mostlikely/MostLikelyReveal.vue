@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** Phone reveal for Most Likely To: who the room landed on, and who you picked. */
-import { Icon } from '@doot-games/ui'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { MostLikelyContent, MostLikelyInput, MostLikelyRevealSummary } from './block'
 

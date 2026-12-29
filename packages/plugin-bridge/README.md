@@ -1,4 +1,4 @@
-# @doot-games/plugin-bridge
+# @crowdplay/plugin-bridge
 
 The typed, Zod-validated `postMessage` bridge between **CrowdPlay** (the trusted host)
 and an **untrusted game plugin** running in a sandboxed, null-origin iframe. This is
@@ -24,7 +24,7 @@ the broader authoring plan: [`docs/plugin-authoring-roadmap.md`](../../docs/plug
 
 ```ts
 // Host side (trusted CrowdPlay app)
-import { createPluginHost, createPortHost } from '@doot-games/plugin-bridge'
+import { createPluginHost, createPortHost } from '@crowdplay/plugin-bridge'
 
 const host = createPluginHost(iframeEl, {
   onReady: () => host.send({ t: 'init', block: 'trivia', role: 'player', theme }),
@@ -33,7 +33,7 @@ const host = createPluginHost(iframeEl, {
 iframeEl.addEventListener('load', () => host.bootstrap())
 
 // Plugin side (inside the sandboxed iframe)
-import { connectToHost } from '@doot-games/plugin-bridge'
+import { connectToHost } from '@crowdplay/plugin-bridge'
 
 const conn = await connectToHost({
   onRound: (m) => render(m.content),

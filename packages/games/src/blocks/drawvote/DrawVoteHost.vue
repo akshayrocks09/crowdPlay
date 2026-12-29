@@ -4,10 +4,10 @@
  * reveal (peek to show a live tally); at reveal the winner is crowned and each
  * drawing is credited to its artist.
  */
-import type { RoundState } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { DrawThumb } from '@doot-games/ui'
-import type { DrawValue } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { DrawThumb } from '@crowdplay/ui'
+import type { DrawValue } from '@crowdplay/ui'
 import { computed, ref } from 'vue'
 import { winnersOf } from '../scoring'
 import type { DrawVoteContent, DrawVoteInput, DrawVoteRevealSummary } from './block'

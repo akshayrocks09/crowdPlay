@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /** Phone input for Collect: pick a photo (downscaled on-device before it rides the
  *  relay) or type a short line. Controlled via v-model. */
-import { compressPhoto } from '@doot-games/ui'
+import { compressPhoto } from '@crowdplay/ui'
 import { ref } from 'vue'
 import type { CollectContent, CollectInput } from './block'
 

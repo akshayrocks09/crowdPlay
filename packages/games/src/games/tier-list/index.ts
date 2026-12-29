@@ -9,8 +9,8 @@
  * Deck-feedable: attach a prompt deck of subjects (one per row) and the host tiers
  * your list instead of the built-in pool.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { tierBlock } from '../../blocks/tier/block'
 import { DEFAULT_TIERS } from '../../blocks/tier/logic'
 import { promptFromRow } from '../../runtime/decks'

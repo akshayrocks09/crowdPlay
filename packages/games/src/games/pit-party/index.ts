@@ -10,7 +10,7 @@
  * with the parked `pit-race` round giving the engine a round to sit on. All the race
  * math is the pure, tested simulation in `sim/` + `logic.ts`.
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import { raceBlock } from './block'
 import PitPartyAudience from './Audience.vue'
 import PitPartyHost from './Host.vue'

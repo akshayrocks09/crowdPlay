@@ -1,4 +1,4 @@
-# @doot-games/engine
+# @crowdplay/engine
 
 The framework-agnostic core: a thin CLASP relay wrapper, the room runtime, and the
 phase/round state machine. Knows nothing about any game.
@@ -27,4 +27,4 @@ phase/round state machine. Knows nothing about any game.
 - Types: `RoomMeta`, `Player`, `Phase`, `RoundState`, …
 
 Vue bindings (`useDootRoom`, `provideDootRoom`, `injectDootRoom`) are at
-`@doot-games/engine/vue`. The engine never imports a game.
+`@crowdplay/engine/vue`. The engine never imports a game.

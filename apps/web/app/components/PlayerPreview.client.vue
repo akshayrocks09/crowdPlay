@@ -10,7 +10,7 @@
  * option chips in the preview (Alex / Sam / Jordan) instead of an empty state.
  * Client-only: these views aren't SSR-safe.
  */
-import { type DootRoom, provideDootRoom } from '@doot-games/engine/vue'
+import { type DootRoom, provideDootRoom } from '@crowdplay/engine/vue'
 import { type Component, computed } from 'vue'
 
 const props = withDefaults(

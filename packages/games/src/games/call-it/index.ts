@@ -11,7 +11,7 @@
  * tested logic in `logic.ts`. Nothing is withheld (the outcome happens in the real world,
  * it is not stored in the config).
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import { callitBlock } from '../../blocks/callit/block'
 import { EXAMPLE_PROMPTS, OPTION_SETS } from './logic'
 import CallItHost from './Host.vue'

@@ -5,8 +5,8 @@
  * the editor mounts it with v-model over `config.decks`. Parsing is the pure
  * `parseSheet`; rounds bind to these decks via <RoundBindings>.
  */
-import { parseSheet } from '@doot-games/games'
-import type { DeckColumn, DeckUse } from '@doot-games/sdk'
+import { parseSheet } from '@crowdplay/games'
+import type { DeckColumn, DeckUse } from '@crowdplay/sdk'
 import { computed, ref } from 'vue'
 
 // `refDecks` carries the columns/rows/name the editor fetched for any LINKED (`{ ref }`)

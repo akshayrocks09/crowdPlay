@@ -281,7 +281,7 @@ to a party host now. The sandbox/coder tiers follow.
    1c. ~~In-app AI content generation~~ **dropped** (owner: no Doot-paid AI). The AI path
        is "Connect with Claude" (the MCP server), see step 6, now prioritized.
    1d. **Custom-renderer registry** + authoring quality/a11y guardrails.
-2. **Harden the shipped sandbox.** Origin live ✅, `@doot-games/plugin-bridge` shipped ✅;
+2. **Harden the shipped sandbox.** Origin live ✅, `@crowdplay/plugin-bridge` shipped ✅;
    apply the security hardening above (source-pin, rate/size/phase caps, protocol
    version, `img-src`) and decide same-origin bundle re-hosting **before** wiring the
    bridge into `apps/web`.
@@ -304,16 +304,16 @@ to a party host now. The sandbox/coder tiers follow.
   `crowdplay.app`.
 - **Host views: in-process vs in-frame.** Leaning in-process (trusted render) to keep the
   bridge small.
-- **Where the editor lives.** A `@doot-games/plugin-editor` package vs an `apps/web`-only
+- **Where the editor lives.** A `@crowdplay/plugin-editor` package vs an `apps/web`-only
   component. Lean package, to match the bridge/dev split.
 - **AI metering for the in-app assistant.** BYOK-via-gateway vs platform-metered. The MCP
   rail sidesteps key custody.
 
 ## What already exists (don't rebuild it)
 
-- **`@doot-games/plugin-bridge`** - the shipped, tested host/plugin transport + Zod
+- **`@crowdplay/plugin-bridge`** - the shipped, tested host/plugin transport + Zod
   protocol (being hardened per the audit).
 - **Working dev harness:** `examples/external-plugin/` - `npx vite` → `/dev-host.html`.
 - **Schema-driven editor:** `GameEditor.client.vue` + `packages/ui/src/schema-form/`.
-- **The authoring contract:** `@doot-games/sdk` (`defineBlock`/`defineGame`).
+- **The authoring contract:** `@crowdplay/sdk` (`defineBlock`/`defineGame`).
 - **The full security design:** `docs/external-plugins.md`.

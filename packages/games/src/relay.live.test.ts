@@ -13,7 +13,7 @@
  *
  *   DOOT_LIVE=1 pnpm vitest run packages/games/src/relay.live.test.ts
  */
-import { type RelayClient, type RelayValue, addr, createClaspRelay, createRoom, makeRoomCode } from '@doot-games/engine'
+import { type RelayClient, type RelayValue, addr, createClaspRelay, createRoom, makeRoomCode } from '@crowdplay/engine'
 import { describe, expect, it } from 'vitest'
 import { quipClash } from './games/quip-clash'
 import { voteBox } from './games/votebox'

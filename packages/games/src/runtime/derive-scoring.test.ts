@@ -5,7 +5,7 @@
  * wager points the phones announced, two own-scale boards added together, and a
  * Most Likely To game crowning a team for being nominated.
  */
-import type { GameComposition, GamePlugin, ResultsFragment, ScorePlayer } from '@doot-games/sdk'
+import type { GameComposition, GamePlugin, ResultsFragment, ScorePlayer } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { guessBlock } from '../blocks/guess/block'
 import { mostLikelyBlock } from '../blocks/mostlikely/block'

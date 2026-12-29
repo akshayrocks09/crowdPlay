@@ -25,7 +25,7 @@ the droplet. Pushing to `main` runs `.github/workflows/deploy.yml`:
 
 1. **check** - `pnpm test` + `pnpm -r typecheck` (gates the rest).
 2. **build** - builds `docker/Dockerfile` and pushes the image to GHCR
-   (`ghcr.io/akshayrocks09/doot-games:latest`).
+   (`ghcr.io/akshayrocks09/crowdplay:latest`).
 3. **deploy** - SSHes to the droplet and rolls out the new image, guarded:
    - **snapshots the live DB first** (`docker/predeploy-snapshot.mjs`, `VACUUM INTO`
      inside the running container) to `/opt/doot/data/predeploy/<stamp>-<sha>.sqlite`,

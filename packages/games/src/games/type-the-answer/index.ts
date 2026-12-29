@@ -9,8 +9,8 @@
  * by `|`) and the host plays your questions instead of the built-in pool. The
  * answer column is withheld from non-owners (`answerColumns`, invariant #3).
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { answerBlock } from '../../blocks/answer/block'
 import { answerRowFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

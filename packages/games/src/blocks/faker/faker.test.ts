@@ -3,7 +3,7 @@
  * answer withholding, the derive that learns the faker from the source round's
  * answer key, and the catch/escape scoring with its edge cases.
  */
-import type { DeriveContext, ScorePlayer } from '@doot-games/sdk'
+import type { DeriveContext, ScorePlayer } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { type AccuseAnswer, type AccuseContent, type AccuseInput, accuseBlock } from '../accuse/block'
 import { type FakerAnswer, type FakerContent, type FakerSecret, fakerBlock } from './block'

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 /** Open a saved game in the editor: edit in place (owner) or fork it (others,
  *  when the owner allowed forking). */
-import type { GameComposition } from '@doot-games/sdk'
+import type { GameComposition } from '@crowdplay/sdk'
 
 const route = useRoute()
 const id = computed(() => String(route.params.id))

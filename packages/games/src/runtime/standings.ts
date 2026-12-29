@@ -4,7 +4,7 @@
  * per-block aggregates (and the team roll-up) the final results use, no second
  * scoring path to keep in sync. Pure + deterministic; nothing durable.
  */
-import type { GameComposition, GamePlugin, StandardResults } from '@doot-games/sdk'
+import type { GameComposition, GamePlugin, StandardResults } from '@crowdplay/sdk'
 import { type ScoreGameContext, scoreGame } from './derive'
 
 /**

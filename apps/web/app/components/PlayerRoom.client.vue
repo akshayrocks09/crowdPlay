@@ -4,10 +4,10 @@
  * the host's published meta to learn which plugin is running, then provides the
  * room to that plugin's Player view and renders it.
  */
-import { createClaspRelay } from '@doot-games/engine'
-import { provideDootRoom, useDootRoom } from '@doot-games/engine/vue'
-import { GamePlayer, getPlugin } from '@doot-games/games'
-import { Avatar, PhoneShell } from '@doot-games/ui'
+import { createClaspRelay } from '@crowdplay/engine'
+import { provideDootRoom, useDootRoom } from '@crowdplay/engine/vue'
+import { GamePlayer, getPlugin } from '@crowdplay/games'
+import { Avatar, PhoneShell } from '@crowdplay/ui'
 import { computed, onScopeDispose, ref, watch } from 'vue'
 
 const props = defineProps<{ room: string; name: string }>()

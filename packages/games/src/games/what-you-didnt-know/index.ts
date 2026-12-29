@@ -14,8 +14,8 @@
  * the quick-draw tiebreaker, the final lightning round, and the specialty rounds
  * (theme songs, poorly described plots, Six Degrees, etc.).
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { buzzerBlock } from '../../blocks/buzzer/block'
 import { choiceFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

@@ -4,8 +4,8 @@
  * If you were the faker it tells you whether you escaped; otherwise whether your
  * accusation landed.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { Icon } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { AccuseInput, AccuseRevealSummary } from './block'
 

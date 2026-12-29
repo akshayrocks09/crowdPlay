@@ -1,5 +1,5 @@
 {
-  "name": "@doot-games/sdk",
+  "name": "@crowdplay/sdk",
   "version": "0.0.0",
   "description": "The CrowdPlay game plugin contract: manifest, config schemas, round primitives, scoring.",
   "license": "MIT",
@@ -13,8 +13,8 @@
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
-    "@doot-games/engine": "workspace:*",
-    "@doot-games/themes": "workspace:*",
+    "@crowdplay/engine": "workspace:*",
+    "@crowdplay/themes": "workspace:*",
     "zod": "^4.6.7"
   },
   "peerDependencies": {

@@ -9,8 +9,8 @@
  * clue round via `RoundInstance.from`. The target is withheld (redactContent + a
  * REDACTION_RULES entry) and reaches only the clue-giver's private address.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { wavelengthBlock } from '../../blocks/wavelength/block'
 import { seededShuffle } from '../../runtime/derive'
 

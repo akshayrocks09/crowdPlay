@@ -1,5 +1,5 @@
 {
-  "name": "@doot-games/plugin-bridge",
+  "name": "@crowdplay/plugin-bridge",
   "version": "0.0.0",
   "description": "Typed, Zod-validated postMessage bridge between CrowdPlay (host) and an untrusted, sandboxed game plugin.",
   "license": "MIT",

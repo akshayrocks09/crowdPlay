@@ -20,10 +20,10 @@
  * at `react`, after the target chose to share it. Scoring is the pure reaction-cut
  * logic in `truthshare.ts`.
  */
-import type { RelayValue } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GameComposition, GamePlugin, StandardResults } from '@doot-games/sdk'
-import { ConfettiBurst, DButton, Icon, RoomTicket, RosterChips } from '@doot-games/ui'
+import type { RelayValue } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GameComposition, GamePlugin, StandardResults } from '@crowdplay/sdk'
+import { ConfettiBurst, DButton, Icon, RoomTicket, RosterChips } from '@crowdplay/ui'
 import { type Ref, computed, inject, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import type { SpotlightContent } from '../../blocks/spotlight/block'
 import GameResults from '../../runtime/GameResults.vue'

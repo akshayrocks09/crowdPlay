@@ -8,8 +8,8 @@
  * The split round derives its scenarios from the fill round (via the fill block's
  * toVoteText + DeriveSource.render). A fresh set of frames is drawn each play.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { fillBlock } from '../../blocks/fill/block'
 import { splitBlock } from '../../blocks/split/block'
 import { frameFromRow } from '../../runtime/decks'

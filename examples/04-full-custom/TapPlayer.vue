@@ -8,7 +8,7 @@
  * (`submit`, ...). Here: when voting is open, every tap submits an incrementing
  * count; otherwise we show a waiting/lobby/results message.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
+import { injectDootRoom } from '@crowdplay/engine/vue'
 import { computed, ref } from 'vue'
 
 defineProps<{ plugin: unknown }>() // the renderer passes :plugin; unused here

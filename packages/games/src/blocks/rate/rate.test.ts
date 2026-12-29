@@ -1,4 +1,4 @@
-import type { BlockResultsContext } from '@doot-games/sdk'
+import type { BlockResultsContext } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { type RateContent, type RateInput, rateBlock } from './block'
 

@@ -2,11 +2,11 @@
 /**
  * Full-custom Results. You can render results however you like, or reuse the
  * shared widgets (Leaderboard, VoteBars, StatStrip, ConfettiBurst) from
- * @doot-games/ui. Here we reuse Leaderboard + ConfettiBurst over the summary the
+ * @crowdplay/ui. Here we reuse Leaderboard + ConfettiBurst over the summary the
  * host published via `room.host.finish(...)`.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { ConfettiBurst, Leaderboard } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { ConfettiBurst, Leaderboard } from '@crowdplay/ui'
 import { computed } from 'vue'
 
 defineProps<{ plugin: unknown }>()

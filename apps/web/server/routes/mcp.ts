@@ -13,13 +13,13 @@
  * POST gets a 401 with a WWW-Authenticate pointing at the protected-resource
  * metadata, which is how Claude discovers the OAuth flow.
  */
-import { gameCatalog } from '@doot-games/games/catalog'
+import { gameCatalog } from '@crowdplay/games/catalog'
 import {
   DEFAULT_TITLE,
   type ParsedGame,
   parseMarkdownGame,
   parseSheet,
-} from '@doot-games/games/markdown'
+} from '@crowdplay/games/markdown'
 import { withMcpAuth } from 'better-auth/plugins'
 
 const SERVER_INFO = { name: 'doot', title: 'CrowdPlay', version: '0.1.0' }

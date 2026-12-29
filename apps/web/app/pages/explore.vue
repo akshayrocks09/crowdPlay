@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { flagshipGames, gameCatalog } from '@doot-games/games/catalog'
-import { themeList } from '@doot-games/themes'
-import { GameCover } from '@doot-games/ui'
+import { flagshipGames, gameCatalog } from '@crowdplay/games/catalog'
+import { themeList } from '@crowdplay/themes'
+import { GameCover } from '@crowdplay/ui'
 import { computed, ref } from 'vue'
 
 interface SavedGameSummary {

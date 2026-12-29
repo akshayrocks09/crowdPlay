@@ -14,8 +14,8 @@ import {
   type Unsubscribe,
   RoomRuntime,
   addr,
-} from '@doot-games/engine'
-import type { ScorePlayer } from '@doot-games/sdk'
+} from '@crowdplay/engine'
+import type { ScorePlayer } from '@crowdplay/sdk'
 import { afterEach, describe, expect, it } from 'vitest'
 import { faker } from '../games/faker'
 import {

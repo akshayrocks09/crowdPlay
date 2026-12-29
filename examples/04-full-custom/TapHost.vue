@@ -4,8 +4,8 @@
  * (lobby / active / results) itself and drives the room with `room.host.*`
  * actions. The engine validates which actions are legal via `room.host.can(...)`.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { RelayValue } from '@doot-games/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { RelayValue } from '@crowdplay/engine'
 import { computed } from 'vue'
 import TapResults from './TapResults.vue'
 

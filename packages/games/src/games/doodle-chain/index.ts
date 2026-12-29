@@ -9,8 +9,8 @@
  * (the frozen ring) and the immediately-previous round (the thing to build on) via
  * `RoundInstance.from`. Unscored; the only custom piece is the gallery "unspool".
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { doodleBlock } from '../../blocks/doodle/block'
 import { seededShuffle } from '../../runtime/derive'
 import DoodleChainResults from './DoodleChainResults.vue'

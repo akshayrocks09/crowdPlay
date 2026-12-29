@@ -2,7 +2,7 @@
  * Rate, a single-type game composing only the rate block. Its default deck
  * uses a tier scale (D→S) to show off non-numeric scales.
  */
-import { type RoundInstance, defineGame } from '@doot-games/sdk'
+import { type RoundInstance, defineGame } from '@crowdplay/sdk'
 import { rateBlock } from '../../blocks/rate/block'
 
 const tierScale = {

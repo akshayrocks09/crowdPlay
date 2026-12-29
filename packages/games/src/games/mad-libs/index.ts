@@ -5,8 +5,8 @@
  * round derives its options from the fill round via the fill block's toVoteText.
  * A fresh set of stories is drawn from a pool each play (buildConfig).
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { fillBlock } from '../../blocks/fill/block'
 import { voteBlock } from '../../blocks/vote/block'
 import { storyFromRow } from '../../runtime/decks'

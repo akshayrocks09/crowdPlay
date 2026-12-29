@@ -3,7 +3,7 @@
  * using it is just a composition (Way 1). Register both: export `sliderBlock`
  * from packages/games/src/index.ts, and add this game to the registry + catalog.
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import { sliderBlock } from './block'
 
 export const hotTakes = defineGame({

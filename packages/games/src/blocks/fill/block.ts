@@ -7,7 +7,7 @@
  * Like Quip, this scores nothing itself and shows only a count on the big screen
  * (the words are withheld until the story is revealed in the vote round).
  */
-import { type ResultsFragment, defineBlock, promptText, z } from '@doot-games/sdk'
+import { type ResultsFragment, defineBlock, promptText, z } from '@crowdplay/sdk'
 import FillHost from './FillHost.vue'
 import FillPlayer from './FillPlayer.vue'
 

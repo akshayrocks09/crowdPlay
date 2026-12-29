@@ -4,8 +4,8 @@
  * games and decks. Nothing about a live session is stored here, only the durable
  * lineup. Mirrors decks-repo.
  */
-import { z } from '@doot-games/sdk'
-import { isKnownPlugin } from '@doot-games/games/catalog'
+import { z } from '@crowdplay/sdk'
+import { isKnownPlugin } from '@crowdplay/games/catalog'
 import { and, desc, eq } from 'drizzle-orm'
 import { type Visibility, playlists, useDb } from './db'
 import { authorsFor } from './users'

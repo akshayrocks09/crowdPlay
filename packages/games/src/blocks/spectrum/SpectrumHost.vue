@@ -4,8 +4,8 @@
  * placements stay hidden so nobody anchors on the room). At reveal it plots every
  * mark on the dial and draws the consensus line.
  */
-import type { RoundState } from '@doot-games/engine'
-import { SpectrumDial } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { SpectrumDial } from '@crowdplay/ui'
 import { computed } from 'vue'
 import { type SpectrumContent, type SpectrumInput, scoreSpectrum } from './logic'
 

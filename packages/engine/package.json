@@ -1,5 +1,5 @@
 {
-  "name": "@doot-games/engine",
+  "name": "@crowdplay/engine",
   "version": "0.0.0",
   "description": "CLASP wrapper and room runtime for CrowdPlay. Framework-agnostic core plus Vue composables.",
   "license": "MIT",

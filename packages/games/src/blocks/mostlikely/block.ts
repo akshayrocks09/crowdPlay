@@ -17,7 +17,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import MostLikelyHost from './MostLikelyHost.vue'
 import MostLikelyPlayer from './MostLikelyPlayer.vue'
 import MostLikelyReveal from './MostLikelyReveal.vue'

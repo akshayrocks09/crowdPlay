@@ -12,7 +12,7 @@
  * nature (the fun is the race), it is dealt deterministically per player from the room
  * seed, and it never travels the relay, so there is no answer key to redact.
  */
-import { type ResultsFragment, defineBlock, z } from '@doot-games/sdk'
+import { type ResultsFragment, defineBlock, z } from '@crowdplay/sdk'
 import { type PropType, defineComponent, h } from 'vue'
 
 const packSchema = z.object({

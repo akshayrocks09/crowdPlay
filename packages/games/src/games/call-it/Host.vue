@@ -10,10 +10,10 @@
  *   - `/x/board` (host -> all, retained): the running standings across all calls.
  * All scoring is the pure, tested logic in `logic.ts`.
  */
-import type { RelayValue } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GameComposition, GamePlugin, StandardResults } from '@doot-games/sdk'
-import { ConfettiBurst, DButton, Icon, RoomTicket, RosterChips } from '@doot-games/ui'
+import type { RelayValue } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GameComposition, GamePlugin, StandardResults } from '@crowdplay/sdk'
+import { ConfettiBurst, DButton, Icon, RoomTicket, RosterChips } from '@crowdplay/ui'
 import { type Ref, computed, inject, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import type { CallitContent } from '../../blocks/callit/block'
 import GameResults from '../../runtime/GameResults.vue'

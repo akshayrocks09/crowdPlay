@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import type { RelayValue, RoundState } from '@doot-games/engine'
-import { OptionGrid } from '@doot-games/ui'
+import type { RelayValue, RoundState } from '@crowdplay/engine'
+import { OptionGrid } from '@crowdplay/ui'
 import { type ComputedRef, computed, inject } from 'vue'
 import type { PollContent, PollInput } from './block'
 

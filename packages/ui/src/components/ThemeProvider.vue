@@ -2,11 +2,11 @@
 /**
  * Applies a CrowdPlay theme globally: sets `data-theme` on the document root so
  * token rules take effect, and injects the generated theme stylesheet once.
- * The TS token objects in @doot-games/themes are the single source of truth.
+ * The TS token objects in @crowdplay/themes are the single source of truth.
  * Use one provider per app and change its `themeId` to switch themes (it does
  * not scope a subtree, it drives the document root). See PRD section 9.
  */
-import { allThemesCss, getTheme } from '@doot-games/themes'
+import { allThemesCss, getTheme } from '@crowdplay/themes'
 import { computed, onMounted, watchEffect } from 'vue'
 
 const props = withDefaults(defineProps<{ themeId?: string | null }>(), { themeId: 'doot' })

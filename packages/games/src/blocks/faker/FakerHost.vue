@@ -5,8 +5,8 @@
  * (the answer-withholding invariant, enforced in the view itself). The word lives
  * on each non-faker's private phone, not here.
  */
-import type { RoundState } from '@doot-games/engine'
-import { Icon } from '@doot-games/ui'
+import type { RoundState } from '@crowdplay/engine'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { FakerContent, FakerInput } from './block'
 

@@ -6,8 +6,8 @@
  * with the host's canvas. The host's stream server arms itself on the first viewer
  * hello, so simply being here turns the broadcast on.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GamePlugin } from '@doot-games/sdk'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GamePlugin } from '@crowdplay/sdk'
 import { computed, onMounted, onUnmounted, ref, shallowRef } from 'vue'
 import { type ViewerState, createViewer, webrtcSupported } from './stream'
 

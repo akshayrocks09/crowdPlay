@@ -1,4 +1,4 @@
-import { z } from '@doot-games/sdk'
+import { z } from '@crowdplay/sdk'
 
 const patchSchema = z
   .object({

@@ -4,7 +4,7 @@
  * vote for yourself), found by matching their submission from the collect round (the
  * relay only gives a player their own input back).
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
+import { injectDootRoom } from '@crowdplay/engine/vue'
 import { computed } from 'vue'
 import type { PhotoVoteContent, PhotoVoteInput } from './block'
 

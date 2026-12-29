@@ -9,7 +9,7 @@
  * channels, with the parked `cellar` round giving the engine a round to sit on. All
  * the outcome logic is the pure, tested code in `quiz-or-die-logic.ts`.
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import { cellarBlock } from '../../blocks/cellar/block'
 import type { CellarFinalCat, CellarQuestion } from '../../blocks/cellar/block'
 import { cellarRowFromRow } from '../../runtime/decks'

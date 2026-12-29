@@ -8,8 +8,8 @@
  * fibvote round derives its options from them and injects the withheld truth. A
  * fresh set of questions is drawn from a pool each play (buildConfig).
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { fibBlock } from '../../blocks/fibvote/block'
 import { quipBlock } from '../../blocks/quip/block'
 import { factFromRow } from '../../runtime/decks'

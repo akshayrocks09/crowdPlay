@@ -12,10 +12,10 @@
  *   - `/x/result` (host -> all, retained): the verified winners, in finishing order.
  * All win detection + scoring is the pure, tested logic in `logic.ts`.
  */
-import type { RelayValue } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GameComposition, GamePlugin, StandardResults } from '@doot-games/sdk'
-import { ConfettiBurst, DButton, Icon, RoomTicket, RosterChips } from '@doot-games/ui'
+import type { RelayValue } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GameComposition, GamePlugin, StandardResults } from '@crowdplay/sdk'
+import { ConfettiBurst, DButton, Icon, RoomTicket, RosterChips } from '@crowdplay/ui'
 import { type Ref, computed, inject, onMounted, ref, watch } from 'vue'
 import type { BingoContent } from '../../blocks/bingo/block'
 import GameResults from '../../runtime/GameResults.vue'

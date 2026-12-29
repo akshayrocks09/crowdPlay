@@ -1,4 +1,4 @@
-import type { ScorePlayer } from '@doot-games/sdk'
+import type { ScorePlayer } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { distributionToBars, gameAnswerKeys, scoreGame } from '../runtime/derive'
 import { voteBox } from '../games/votebox'

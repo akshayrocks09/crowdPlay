@@ -9,12 +9,12 @@ CrowdPlay has three layers: a real-time **engine**, a game **plugin contract**, 
 ## Packages
 
 ```
-packages/engine   @doot-games/engine  CLASP wrapper, room runtime, state machine, Vue composable
-packages/sdk      @doot-games/sdk     plugin contract, round primitives, Zod schemas, scoring types
-packages/themes   @doot-games/themes  five theme token packs + CSS generation (the design system)
-packages/ui       @doot-games/ui      theme-aware Vue components + design-system stylesheet
-packages/games    @doot-games/games   blocks (incl. quip/vote/fill/split) + 10 games (incl. flagships) + renderer + scoring + markdown import
-apps/web          @doot-games/web     Nuxt shell: home, explore, create, editor, host, play, auth, /api
+packages/engine   @crowdplay/engine  CLASP wrapper, room runtime, state machine, Vue composable
+packages/sdk      @crowdplay/sdk     plugin contract, round primitives, Zod schemas, scoring types
+packages/themes   @crowdplay/themes  five theme token packs + CSS generation (the design system)
+packages/ui       @crowdplay/ui      theme-aware Vue components + design-system stylesheet
+packages/games    @crowdplay/games   blocks (incl. quip/vote/fill/split) + 10 games (incl. flagships) + renderer + scoring + markdown import
+apps/web          @crowdplay/web     Nuxt shell: home, explore, create, editor, host, play, auth, /api
 ```
 
 **Dependency direction (one-way):** `games → sdk, ui`; `sdk → engine, themes`; `ui → themes, engine`; `apps/web → everything`. The engine never imports a game; the sdk never imports the shell.

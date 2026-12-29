@@ -4,7 +4,7 @@
  * LLM-written spec (see docs/markdown-games.md) and the editor builds the whole
  * composition at once.
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import { accuseBlock } from '../../blocks/accuse/block'
 import { answerBlock } from '../../blocks/answer/block'
 import { ballparkBlock } from '../../blocks/ballpark/block'

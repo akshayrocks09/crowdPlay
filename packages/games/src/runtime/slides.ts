@@ -7,7 +7,7 @@
  * showed up by reading the rendered DOM). The component has no test setup, so
  * rules that can be wrong live here where they can be.
  */
-import type { StandardResults } from '@doot-games/sdk'
+import type { StandardResults } from '@crowdplay/sdk'
 
 export type Distribution = NonNullable<StandardResults['distributions']>[number]
 

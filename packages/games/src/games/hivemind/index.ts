@@ -5,8 +5,8 @@
  * composition over the `hivemind` block, drawing a fresh set of prompts from a
  * large pool each play (`buildConfig`, seeded by the room code).
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { hivemindBlock } from '../../blocks/hivemind/block'
 import { promptFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

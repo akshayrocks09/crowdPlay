@@ -2,7 +2,7 @@
 /** Phone reveal for a Spectrum round: the dial with everyone's marks + the
  *  consensus line, the player's own mark highlighted, and their score (recomputed
  *  with the same consensus curve the host scored with). */
-import { SpectrumDial } from '@doot-games/ui'
+import { SpectrumDial } from '@crowdplay/ui'
 import { computed } from 'vue'
 import { ballparkCloseness } from '../ballpark/block'
 import { BASE_POINTS } from '../scoring'

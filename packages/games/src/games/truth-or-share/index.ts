@@ -15,7 +15,7 @@
  * v1 is TEXT answers only; sharing a photo over the ephemeral relay (with a TTL and
  * the same host moderation gate) is a planned follow-up.
  */
-import { defineGame } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
 import { spotlightBlock } from '../../blocks/spotlight/block'
 import { spotlightRowFromRow } from '../../runtime/decks'
 import { seededShuffle } from '../../runtime/derive'

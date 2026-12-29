@@ -5,10 +5,10 @@
  * needs to draw. Separation of concerns: `logic.ts` = pure rules, this = the show,
  * `Host.vue` = the stage (lobby + render).
  */
-import type { RelayValue } from "@doot-games/engine";
-import { injectDootRoom } from "@doot-games/engine/vue";
-import type { GameComposition, StandardResults } from "@doot-games/sdk";
-import { announce, cancelSpeech, canSpeak, hasVoices, primeSpeech, warmUpSpeech } from "@doot-games/ui";
+import type { RelayValue } from "@crowdplay/engine";
+import { injectDootRoom } from "@crowdplay/engine/vue";
+import type { GameComposition, StandardResults } from "@crowdplay/sdk";
+import { announce, cancelSpeech, canSpeak, hasVoices, primeSpeech, warmUpSpeech } from "@crowdplay/ui";
 import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import type { CellarContent } from "../../blocks/cellar/block";
 import { type HorrorAudio, createHorrorAudio } from "./audio";

@@ -4,8 +4,8 @@
  * hidden (you can't vote for your own), found from their submission in the make
  * round (the relay only ever gives a player their own input back).
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { OptionGrid } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { OptionGrid } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { FibContent, FibInput } from './block'
 

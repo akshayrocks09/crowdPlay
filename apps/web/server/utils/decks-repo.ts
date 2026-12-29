@@ -8,7 +8,7 @@
  * column is "an answer" until a *game* binds it to an answer field. That redaction
  * stays in the game serve path (`redactDecks`); the library stores full data.
  */
-import { DECK_KINDS, type DeckKind, z } from '@doot-games/sdk'
+import { DECK_KINDS, type DeckKind, z } from '@crowdplay/sdk'
 import { and, desc, eq } from 'drizzle-orm'
 import { type Visibility, decks, useDb } from './db'
 import { clampVisibility } from './moderation'

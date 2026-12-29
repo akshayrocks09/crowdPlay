@@ -149,7 +149,7 @@ can migrate their TS pools to declared decks incrementally (dogfooding), or keep
 
 A deck can hold answers (a trivia deck's answer column, a faker word column). The
 answer-withholding invariant (#3) must hold for decks exactly as for rounds, in **both**
-existing paths — `redactGameConfig` (relay, `@doot-games/games`) and
+existing paths — `redactGameConfig` (relay, `@crowdplay/games`) and
 `redactConfigForViewer` (API, `games-repo.ts`).
 
 The binding tells redaction what is secret: a `config.decks` **column is secret** iff
@@ -186,7 +186,7 @@ Pure `parseSheet(text|file) → { columns, rows, errors[] }`, unit-tested.
 
 ## 6. UI (optional, isolated, introspective)
 
-- **Deck editor** (`@doot-games/ui`): a columns + rows grid with add/remove/reorder, a
+- **Deck editor** (`@crowdplay/ui`): a columns + rows grid with add/remove/reorder, a
   per-column type, and an **Import** button (paste/upload → preview → append). Reused by
   the library page and the in-editor deck panel.
 - **Decks library** (`/decks`): list/create/edit/delete the user's decks; import CSV;
@@ -209,9 +209,9 @@ Pure `parseSheet(text|file) → { columns, rows, errors[] }`, unit-tested.
 
 | Layer | Owns |
 | --- | --- |
-| `@doot-games/sdk` | Types: `Deck`, `DeckColumn`, `DeckRef`, the `RoundInstance` additions, the block `pool` descriptor. Pure contract, no logic. |
-| `@doot-games/games` (`runtime/`) | The pure **resolver** (`resolveComposition`) + binding-aware **redaction** helper. Block-aware (uses `pool.fromRow`, `REDACTION_RULES`), framework-free, unit-tested. |
-| `@doot-games/ui` | The **deck editor** grid + the **binding helper** decorator. Reusable, dumb components. |
+| `@crowdplay/sdk` | Types: `Deck`, `DeckColumn`, `DeckRef`, the `RoundInstance` additions, the block `pool` descriptor. Pure contract, no logic. |
+| `@crowdplay/games` (`runtime/`) | The pure **resolver** (`resolveComposition`) + binding-aware **redaction** helper. Block-aware (uses `pool.fromRow`, `REDACTION_RULES`), framework-free, unit-tested. |
+| `@crowdplay/ui` | The **deck editor** grid + the **binding helper** decorator. Reusable, dumb components. |
 | `apps/web` | Durable **decks** (table, `/decks` page, API + CSV-import endpoint), editor wiring, host resolve-at-load, the two redaction call sites, and MCP. |
 
 Each layer is replaceable in isolation; the engine never imports the UI; the durable

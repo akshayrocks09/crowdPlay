@@ -1,6 +1,6 @@
 /**
  * Seed (and re-seed) the public "Decks by CrowdPlay" library. Idempotent: it upserts each
- * deck from decks-by-doot.data.mjs by NAME under a stable CrowdPlay account, so running it
+ * deck from decks-by-crowdplay.data.mjs by NAME under a stable CrowdPlay account, so running it
  * again updates the decks in place instead of duplicating them. Every deck is saved
  * public + remixable so anyone can remix a pool game with it.
  *
@@ -19,7 +19,7 @@
  * remixable. The per-game serve redaction still withholds answers from non-owner hosts
  * of a remix; the source deck itself is a shared content bank, by design.
  */
-import { DECKS } from './decks-by-doot.data.mjs'
+import { DECKS } from './decks-by-crowdplay.data.mjs'
 
 const BASE = process.env.BASE ?? 'http://localhost:3000'
 const EMAIL = process.env.DOOT_EMAIL ?? 'decks@crowdplay.app'

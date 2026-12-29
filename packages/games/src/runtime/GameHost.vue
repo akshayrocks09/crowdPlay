@@ -4,11 +4,11 @@
  * (a common frame around the current block's HostDisplay), the control bar, and
  * the results. No game writes this, it delegates per round to the block.
  */
-import { type RelayValue, isEligible } from '@doot-games/engine'
-import { injectDootRoom } from '@doot-games/engine/vue'
-import type { GameComposition, GamePlugin, RoundInstance, ScorePlayer } from '@doot-games/sdk'
-import { AudioClip, ControlBar, CountdownRing, DButton, Icon, MediaFrame, RoomTicket, RosterChips, StandingsPeek, type StageSfx, createStageSfx } from '@doot-games/ui'
-import type { StandardResults } from '@doot-games/sdk'
+import { type RelayValue, isEligible } from '@crowdplay/engine'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import type { GameComposition, GamePlugin, RoundInstance, ScorePlayer } from '@crowdplay/sdk'
+import { AudioClip, ControlBar, CountdownRing, DButton, Icon, MediaFrame, RoomTicket, RosterChips, StandingsPeek, type StageSfx, createStageSfx } from '@crowdplay/ui'
+import type { StandardResults } from '@crowdplay/sdk'
 import { type Ref, computed, inject, onMounted, onUnmounted, provide, reactive, ref, shallowRef, watch } from 'vue'
 import GameResults from './GameResults.vue'
 import type { FilterTier } from './contentFilter'

@@ -9,7 +9,7 @@
  * live standing makes this a clean standalone block (no engine change). The
  * fraction-of-bankroll variant needs per-player content seeded by the standings.
  */
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import {
   type BlockResultsContext,
   type ResultsFragment,
@@ -17,7 +17,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import { guessOptionSchema } from '../guess/block'
 import WagerHost from './WagerHost.vue'
 import WagerPlayer from './WagerPlayer.vue'

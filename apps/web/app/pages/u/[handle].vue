@@ -4,8 +4,8 @@
  * and the games they have published publicly. Read-only and email-free. An
  * unknown/unclaimed handle renders the 404 page.
  */
-import { gameCatalog } from '@doot-games/games/catalog'
-import { GameCover } from '@doot-games/ui'
+import { gameCatalog } from '@crowdplay/games/catalog'
+import { GameCover } from '@crowdplay/ui'
 import { computed, ref } from 'vue'
 
 interface PublicProfile {

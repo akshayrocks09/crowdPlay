@@ -3,7 +3,7 @@
  * optional subtitle. The section-divider / "and now…" beat at the start of a game
  * or between rounds. The host advances it with a single button; it scores nothing.
  */
-import { defineBlock, z } from '@doot-games/sdk'
+import { defineBlock, z } from '@crowdplay/sdk'
 import TitleView from './TitleView.vue'
 
 export const titleContentSchema = z.object({

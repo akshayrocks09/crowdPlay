@@ -10,7 +10,7 @@
  * It emits a whole TierContent on every change (same contract as SchemaForm), so the
  * editor stores and validates it exactly like any other block.
  */
-import { ImageField } from '@doot-games/ui'
+import { ImageField } from '@crowdplay/ui'
 import { computed, ref } from 'vue'
 import type { TierContent } from './block'
 import { DEFAULT_TIERS } from './logic'

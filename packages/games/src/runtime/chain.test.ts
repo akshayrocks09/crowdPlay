@@ -1,4 +1,4 @@
-import type { DeriveSource } from '@doot-games/sdk'
+import type { DeriveSource } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import {
   chainOrder,

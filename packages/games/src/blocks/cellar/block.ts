@@ -15,7 +15,7 @@
  * API path. The host reads the full (unredacted) config it holds locally for the
  * answers and only ever publishes a question WITHOUT its key over `/x/show`.
  */
-import { type ResultsFragment, defineBlock, z } from '@doot-games/sdk'
+import { type ResultsFragment, defineBlock, z } from '@crowdplay/sdk'
 import { type PropType, defineComponent, h } from 'vue'
 
 export const cellarQuestionSchema = z.object({

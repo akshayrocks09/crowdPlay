@@ -5,7 +5,7 @@
  * and the player's own top pick called out (where did MY #1 land?). Second-screen
  * payoff for a block that otherwise only showed the chart on the big screen.
  */
-import { WinnerBoard } from '@doot-games/ui'
+import { WinnerBoard } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { RankContent, RankInput, RankRevealSummary } from './block'
 

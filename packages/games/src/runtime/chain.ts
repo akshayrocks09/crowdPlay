@@ -16,7 +16,7 @@
  * start), since a changing set would re-order the ring; this module assumes the set
  * it is given is final.
  */
-import type { DeriveSource } from '@doot-games/sdk'
+import type { DeriveSource } from '@crowdplay/sdk'
 
 /**
  * The fixed, ordered ring of chain participants. The input pids are sorted to a

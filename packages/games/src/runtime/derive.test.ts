@@ -1,4 +1,4 @@
-import type { GameComposition } from '@doot-games/sdk'
+import type { GameComposition } from '@crowdplay/sdk'
 import { describe, expect, it } from 'vitest'
 import { fillBlock } from '../blocks/fill/block'
 import { quipBlock } from '../blocks/quip/block'

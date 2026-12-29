@@ -2,7 +2,7 @@
  * The first-party plugin registry. Discrete game types lead; VoteBox is the
  * composite. All are block compositions, no game depends on another.
  */
-import type { GamePlugin } from '@doot-games/sdk'
+import type { GamePlugin } from '@crowdplay/sdk'
 import { backronym } from './games/backronym'
 import { ballpark } from './games/ballpark'
 import { bingo } from './games/bingo'

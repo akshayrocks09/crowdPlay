@@ -8,7 +8,7 @@
  * room sees the moment a round opens - without a relay and without leaking an
  * answer (there is none to leak). Client-only: these views aren't SSR-safe.
  */
-import { type DootRoom, provideDootRoom } from '@doot-games/engine/vue'
+import { type DootRoom, provideDootRoom } from '@crowdplay/engine/vue'
 import { type Component, computed } from 'vue'
 
 const props = withDefaults(

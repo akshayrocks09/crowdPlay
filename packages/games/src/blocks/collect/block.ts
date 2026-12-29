@@ -10,7 +10,7 @@
  * shares into a play-time deck so other rounds can reuse the collected media; see
  * docs/decks-roadmap.md §2.
  */
-import { type BlockResultsContext, type ResultsFragment, defineBlock, promptText, z } from '@doot-games/sdk'
+import { type BlockResultsContext, type ResultsFragment, defineBlock, promptText, z } from '@crowdplay/sdk'
 import CollectHost from './CollectHost.vue'
 import CollectPlayer from './CollectPlayer.vue'
 

@@ -9,7 +9,7 @@
  * actual outcome of each call is unknown until it happens in the real world, so there is
  * nothing to withhold and no answer key in the config.
  */
-import { type ResultsFragment, defineBlock, z } from '@doot-games/sdk'
+import { type ResultsFragment, defineBlock, z } from '@crowdplay/sdk'
 import { type PropType, defineComponent, h } from 'vue'
 
 export const callitContentSchema = z.object({

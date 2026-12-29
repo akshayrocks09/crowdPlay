@@ -4,7 +4,7 @@
  * race. Purely additive (PRD: second-screen, never shared-video - this is an opt-in
  * watch layer, gameplay still rides the relay). Mirrors the Retro Arcade audience.
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
+import { injectDootRoom } from '@crowdplay/engine/vue'
 import { computed, onMounted, onUnmounted, ref, shallowRef } from 'vue'
 import { type ViewerState, createViewer, webrtcSupported } from './stream'
 

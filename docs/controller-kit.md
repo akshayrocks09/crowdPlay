@@ -1,7 +1,7 @@
 # Controller kit
 
 Player-side controls for controller-style games (a phone as a game pad), built as
-reusable, theme-aware pieces in `@doot-games/ui`. This is Phase 1 of the Retro
+reusable, theme-aware pieces in `@crowdplay/ui`. This is Phase 1 of the Retro
 Arcade work: the kit and its libraries, with no game logic and no transport. The
 emulator flagship (Phase 2) and the WebRTC spectator stream (Phase 3) build on it.
 
@@ -47,7 +47,7 @@ gamepad has no slider):
 
 Display: `ConnChip` (relay status) · `PlayerHeader` (identity + score).
 
-Not duplicated (already in `@doot-games/ui`, reuse them): `OptionGrid`,
+Not duplicated (already in `@crowdplay/ui`, reuse them): `OptionGrid`,
 `RatingStrip`, `RankList`, `CountdownRing`, `JoinForm`, `RosterChips`, `Avatar`,
 `ImageField`, `DButton`, `VoteBars`.
 
@@ -72,7 +72,7 @@ It carries logical ids only, so the same layout drives a touch pad, a remapped
 gamepad, or a future user-authored controller, with no kit change.
 
 ```ts
-import { defineLayout } from '@doot-games/ui'
+import { defineLayout } from '@crowdplay/ui'
 
 export const myPad = defineLayout({
   id: 'my-pad',

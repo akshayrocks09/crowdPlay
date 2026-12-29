@@ -7,7 +7,7 @@
  * ("NYC" / "New York City"). Correct-only scoring: a wrong or missing answer earns
  * nothing, exactly like the multiple-choice Guess block.
  */
-import { isEligible } from '@doot-games/engine'
+import { isEligible } from '@crowdplay/engine'
 import {
   type BlockResultsContext,
   type ResultsFragment,
@@ -15,7 +15,7 @@ import {
   defineBlock,
   promptText,
   z,
-} from '@doot-games/sdk'
+} from '@crowdplay/sdk'
 import { matchAnswer } from '../text-match'
 import AnswerHost from './AnswerHost.vue'
 import AnswerPlayer from './AnswerPlayer.vue'

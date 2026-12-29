@@ -4,9 +4,9 @@
  * (you can't vote for yourself), found by matching their submission from the
  * draw round (the relay only gives a player their own input back).
  */
-import { injectDootRoom } from '@doot-games/engine/vue'
-import { DrawThumb } from '@doot-games/ui'
-import type { DrawValue } from '@doot-games/ui'
+import { injectDootRoom } from '@crowdplay/engine/vue'
+import { DrawThumb } from '@crowdplay/ui'
+import type { DrawValue } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { DrawVoteContent, DrawVoteInput } from './block'
 

@@ -7,7 +7,7 @@
  * Used as both the block's HostDisplay and PlayerInput; the extra props those call
  * sites pass are ignored (inheritAttrs off).
  */
-import { useFitScale } from '@doot-games/ui'
+import { useFitScale } from '@crowdplay/ui'
 import { computed, shallowRef } from 'vue'
 import type { TitleContent } from './block'
 

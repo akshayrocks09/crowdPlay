@@ -6,8 +6,8 @@
  * prompts is drawn from a pool each play (buildConfig). It proves the Draw block
  * inside the two-phase make->judge loop.
  */
-import { defineGame } from '@doot-games/sdk'
-import type { RoundInstance } from '@doot-games/sdk'
+import { defineGame } from '@crowdplay/sdk'
+import type { RoundInstance } from '@crowdplay/sdk'
 import { drawBlock } from '../../blocks/draw/block'
 import { drawVoteBlock } from '../../blocks/drawvote/block'
 import { promptFromRow } from '../../runtime/decks'

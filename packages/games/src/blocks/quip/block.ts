@@ -8,7 +8,7 @@
  * (showing the texts here would spoil the anonymized vote). It is meant to be
  * composed before a `vote` round; see the Quip Clash game.
  */
-import { type ResultsFragment, defineBlock, promptText, z } from '@doot-games/sdk'
+import { type ResultsFragment, defineBlock, promptText, z } from '@crowdplay/sdk'
 import QuipHost from './QuipHost.vue'
 import QuipPlayer from './QuipPlayer.vue'
 

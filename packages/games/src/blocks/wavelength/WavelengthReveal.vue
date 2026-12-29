@@ -3,7 +3,7 @@
  * Phone reveal for a Wavelength guess round: the now-revealed target, where you
  * landed, and your points. The clue-giver (who has no guess) just sees the result.
  */
-import { SpectrumDial } from '@doot-games/ui'
+import { SpectrumDial } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { WavelengthInput, WavelengthRevealSummary } from './block'
 

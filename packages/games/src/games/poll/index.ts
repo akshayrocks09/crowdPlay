@@ -1,5 +1,5 @@
 /** Poll (Pulse), opinion questions with no right answer, composing the poll block. */
-import { type RoundInstance, defineGame } from '@doot-games/sdk'
+import { type RoundInstance, defineGame } from '@crowdplay/sdk'
 import { pollBlock } from '../../blocks/poll/block'
 
 const rounds: RoundInstance[] = [

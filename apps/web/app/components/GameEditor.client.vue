@@ -3,14 +3,14 @@
  * The schema-driven game editor. It seeds from a game type's default
  * composition, then lets the host edit the title and the ordered list of
  * rounds, each round authored by a form auto-generated from its block's
- * `contentSchema` (via @doot-games/ui's SchemaForm), with a live preview of the
+ * `contentSchema` (via @crowdplay/ui's SchemaForm), with a live preview of the
  * phone view. "Host this game" stashes the composition in the draft and opens
  * the host screen. Client-only: it mounts block player views and uses the draft.
  */
-import type { AnyBlock, GameComposition, GroupDef, RoundInstance } from '@doot-games/sdk'
-import { getBlock, getPlugin, parseMarkdownGame, resolveComposition } from '@doot-games/games'
-import { themeList } from '@doot-games/themes'
-import { AudioClip, GameTypeIcon, IMAGE_UPLOAD, ImageField, SchemaForm, gameVisual } from '@doot-games/ui'
+import type { AnyBlock, GameComposition, GroupDef, RoundInstance } from '@crowdplay/sdk'
+import { getBlock, getPlugin, parseMarkdownGame, resolveComposition } from '@crowdplay/games'
+import { themeList } from '@crowdplay/themes'
+import { AudioClip, GameTypeIcon, IMAGE_UPLOAD, ImageField, SchemaForm, gameVisual } from '@crowdplay/ui'
 import { computed, onMounted, onScopeDispose, provide, reactive, ref, toRaw, watch } from 'vue'
 
 /** A saved game loaded into the editor (to edit in place or fork). */
@@ -1555,7 +1555,7 @@ onScopeDispose(() => {
                   here, then Import. It replaces the rounds below.
                 </p>
               </div>
-              <a href="https://github.com/akshayrocks09/doot-games/blob/main/docs/markdown-games.md" target="_blank" rel="noopener" class="ed-import-doc">Full guide ↗</a>
+              <a href="https://github.com/akshayrocks09/crowdplay/blob/main/docs/markdown-games.md" target="_blank" rel="noopener" class="ed-import-doc">Full guide ↗</a>
             </div>
 
             <div class="ed-import-actions ed-import-actions--top">

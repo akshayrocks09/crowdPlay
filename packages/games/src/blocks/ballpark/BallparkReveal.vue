@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /** Phone reveal for Ballpark: the answer, your guess, and how close you were. */
-import { Icon } from '@doot-games/ui'
+import { Icon } from '@crowdplay/ui'
 import { computed } from 'vue'
 import type { BallparkContent, BallparkInput, BallparkRevealSummary } from './block'
 

@@ -5,7 +5,7 @@
  * view: on a DRAW round, the neighbor's text to draw; on a DESCRIBE round, the
  * neighbor's drawing to name. You only ever see the ONE thing passed to you.
  */
-import { DrawCanvas, DrawToolbar, type DrawValue, DrawThumb } from '@doot-games/ui'
+import { DrawCanvas, DrawToolbar, type DrawValue, DrawThumb } from '@crowdplay/ui'
 import { computed, ref } from 'vue'
 import type { DoodleInput, DoodleSecret } from './block'
 
