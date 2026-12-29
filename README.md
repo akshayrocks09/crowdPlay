@@ -236,10 +236,6 @@ Contributions are very welcome, especially new game-type plugins, theme packs, a
 
 New game? Compose blocks (see [authoring a game](#authoring-a-game-blocks--compositions)) in `packages/games`. New round kind? Write one block.
 
-## License
-
-[MIT](./LICENSE) © the CrowdPlay contributors.
-
 ## Acknowledgements
 
 Built on the [CLASP](https://github.com/lumencanvas/clasp) real-time relay. Canvas rendering via [Pixi.js](https://pixijs.com), mounted directly through a thin client-only composable. Inspired by the party-game lineage, Jackbox, Kahoot, Gartic Phone, and the open-source clones that proved the demand.
